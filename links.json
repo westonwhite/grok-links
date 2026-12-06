@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "links": [
+    {
+      "category": "Pages",
+      "title": "Client Gifts 2026 (PIN)",
+      "store": "Cloudflare Workers",
+      "price": "—",
+      "url": "https://client-gifts-2026.smithfleet.workers.dev",
+      "verdict": "info",
+      "note": "Private 2026 client-gift planner behind a one-time-per-device login; checks and gift choices autosave across devices.",
+      "added": "2026-12-06",
+      "used_checked": "2026-12-06",
+      "used_price": "none found"
+    },
     {
       "category": "Pages",
       "title": "Mission Control Energy: live energy flow + Tesla timeline",
