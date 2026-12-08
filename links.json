@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "links": [
+    {
+      "category": "Pages",
+      "title": "Weston's 3D Prints",
+      "store": "GitHub Pages",
+      "price": "—",
+      "url": "https://westonwhite.github.io/3d-prints/",
+      "verdict": "info",
+      "note": "Visual collection of Weston's 3D prints, with a render and STL download for each item. Includes the AV-30 knob extensions and the Comanche cup holder and tray r3.",
+      "added": "2026-12-08",
+      "used_checked": "2026-12-08",
+      "used_price": "none found"
+    },
     {
       "category": "Pages",
       "title": "Client Gifts 2026 (PIN)",
