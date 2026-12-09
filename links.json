@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "links": [
+    {
+      "category": "Pages",
+      "title": "3D Worlds + Scanner",
+      "store": "GitHub Pages",
+      "price": "—",
+      "url": "https://westonwhite.github.io/image-blaster/",
+      "verdict": "info",
+      "note": "Walk through 3D worlds from .spz files and turn plain photos into a printable STL for the P1S. Scanner page: https://westonwhite.github.io/image-blaster/scanner.html",
+      "added": "2026-12-09",
+      "used_checked": "2026-12-09",
+      "used_price": "none found"
+    },
     {
       "category": "Pages",
       "title": "Weston's 3D Prints",
