@@ -1,2927 +1,528 @@
 {
- "title": "Weston's car movie & series library",
+ "title": "Weston's car movie library (relay-tested)",
  "generated": "2026-12-16",
- "player": "Tesla v2 video player (2.5.15)",
- "howToPlay": "Paste a direct MP4 link into the player's 'Direct video URL' box, or tap a link on the links page.",
- "series": [
-  {
-   "slug": "bonanza",
-   "title": "Bonanza",
-   "kind": "series",
-   "genre": "Western",
-   "note": "24 public-domain episodes, seasons 1-2",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/bonanzapd",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "Bonanza s01e19 THE GUNMEN",
-     "file": "Bonanza s01e19 THE GUNMEN.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e19%20THE%20GUNMEN.mp4",
-     "bytes": 237214478,
-     "seconds": 2896
-    },
-    {
-     "n": 2,
-     "title": "Bonanza s01e20 THE FEAR MERCHANTS",
-     "file": "Bonanza s01e20 THE FEAR MERCHANTS.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e20%20THE%20FEAR%20MERCHANTS.mp4",
-     "bytes": 188824197,
-     "seconds": 2894
-    },
-    {
-     "n": 3,
-     "title": "Bonanza s01e21 THE SPANISH GRANT",
-     "file": "Bonanza s01e21 THE SPANISH GRANT.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e21%20THE%20SPANISH%20GRANT.mp4",
-     "bytes": 191749098,
-     "seconds": 2892
-    },
-    {
-     "n": 4,
-     "title": "Bonanza s01e22 BLOOD ON THE LAND",
-     "file": "Bonanza s01e22 BLOOD ON THE LAND.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e22%20BLOOD%20ON%20THE%20LAND.mp4",
-     "bytes": 237651032,
-     "seconds": 2884
-    },
-    {
-     "n": 5,
-     "title": "Bonanza s01e23 DESERT JUSTICE",
-     "file": "Bonanza s01e23 DESERT JUSTICE.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e23%20DESERT%20JUSTICE.mp4",
-     "bytes": 186415735,
-     "seconds": 2897
-    },
-    {
-     "n": 6,
-     "title": "Bonanza s01e24 THE STRANGER",
-     "file": "Bonanza s01e24 THE STRANGER.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e24%20THE%20STRANGER.mp4",
-     "bytes": 199220318,
-     "seconds": 2893
-    },
-    {
-     "n": 7,
-     "title": "Bonanza s01e25 ESCAPE TO PONDEROSA",
-     "file": "Bonanza s01e25 ESCAPE TO PONDEROSA.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e25%20ESCAPE%20TO%20PONDEROSA.mp4",
-     "bytes": 216591209,
-     "seconds": 2893
-    },
-    {
-     "n": 8,
-     "title": "Bonanza s01e26 THE AVENGER",
-     "file": "Bonanza s01e26 THE AVENGER.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e26%20THE%20AVENGER.mp4",
-     "bytes": 195438517,
-     "seconds": 2895
-    },
-    {
-     "n": 9,
-     "title": "Bonanza s01e27 THE LAST TROPHY",
-     "file": "Bonanza s01e27 THE LAST TROPHY.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e27%20THE%20LAST%20TROPHY.mp4",
-     "bytes": 216519566,
-     "seconds": 2893
-    },
-    {
-     "n": 10,
-     "title": "Bonanza s01e28 SAN FRANCISCO",
-     "file": "Bonanza s01e28 SAN FRANCISCO.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e28%20SAN%20FRANCISCO.mp4",
-     "bytes": 201277854,
-     "seconds": 2893
-    },
-    {
-     "n": 11,
-     "title": "Bonanza s01e30 FEET OF CLAY",
-     "file": "Bonanza s01e30 FEET OF CLAY.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e30%20FEET%20OF%20CLAY.mp4",
-     "bytes": 226078380,
-     "seconds": 2891
-    },
-    {
-     "n": 12,
-     "title": "Bonanza s01e31 DARK STAR",
-     "file": "Bonanza s01e31 DARK STAR.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e31%20DARK%20STAR.mp4",
-     "bytes": 212891345,
-     "seconds": 2891
-    },
-    {
-     "n": 13,
-     "title": "Bonanza s01e32 DEATH AT DAWN",
-     "file": "Bonanza s01e32 DEATH AT DAWN.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s01e32%20DEATH%20AT%20DAWN.mp4",
-     "bytes": 203091889,
-     "seconds": 2894
-    },
-    {
-     "n": 14,
-     "title": "Bonanza s02e01 SHOWDOWN",
-     "file": "Bonanza s02e01 SHOWDOWN.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e01%20SHOWDOWN.mp4",
-     "bytes": 201795476,
-     "seconds": 2932
-    },
-    {
-     "n": 15,
-     "title": "Bonanza s02e02 THE MISSION",
-     "file": "Bonanza s02e02 THE MISSION [360p].mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e02%20THE%20MISSION%20%5B360p%5D.mp4",
-     "bytes": 215442446,
-     "seconds": 2912
-    },
-    {
-     "n": 16,
-     "title": "Bonanza s02e03 BADGE WITHOUT HONOR",
-     "file": "Bonanza s02e03 BADGE WITHOUT HONOR.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e03%20BADGE%20WITHOUT%20HONOR.mp4",
-     "bytes": 209326315,
-     "seconds": 2893
-    },
-    {
-     "n": 17,
-     "title": "Bonanza s02e04 THE MILL",
-     "file": "Bonanza s02e04 THE MILL.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e04%20THE%20MILL.mp4",
-     "bytes": 275736324,
-     "seconds": 2888
-    },
-    {
-     "n": 18,
-     "title": "Bonanza s02e06 DENVER MCKEE",
-     "file": "Bonanza s02e06 DENVER MCKEE.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e06%20DENVER%20MCKEE.mp4",
-     "bytes": 191706111,
-     "seconds": 2890
-    },
-    {
-     "n": 19,
-     "title": "Bonanza s02e10 THE LAST VIKING",
-     "file": "Bonanza s02e10 THE LAST VIKING.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e10%20THE%20LAST%20VIKING.mp4",
-     "bytes": 270690993,
-     "seconds": 2891
-    },
-    {
-     "n": 20,
-     "title": "Bonanza s02e11 THE TRAIL GANG",
-     "file": "Bonanza s02e11 THE TRAIL GANG.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e11%20THE%20TRAIL%20GANG.mp4",
-     "bytes": 310404845,
-     "seconds": 2889
-    },
-    {
-     "n": 21,
-     "title": "Bonanza s02e12 THE SAVAGE",
-     "file": "Bonanza s02e12 THE SAVAGE.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e12%20THE%20SAVAGE.mp4",
-     "bytes": 275859437,
-     "seconds": 2891
-    },
-    {
-     "n": 22,
-     "title": "Bonanza s02e13 SILENT THUNDER",
-     "file": "Bonanza s02e13 SILENT THUNDER.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e13%20SILENT%20THUNDER.mp4",
-     "bytes": 284144565,
-     "seconds": 2891
-    },
-    {
-     "n": 23,
-     "title": "Bonanza s02e14 THE APE",
-     "file": "Bonanza s02e14 THE APE.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e14%20THE%20APE.mp4",
-     "bytes": 231046051,
-     "seconds": 2892
-    },
-    {
-     "n": 24,
-     "title": "Bonanza s02e15 THE BLOOD LINE",
-     "file": "Bonanza s02e15 THE BLOOD LINE.mp4",
-     "url": "https://archive.org/download/bonanzapd/Bonanza%20s02e15%20THE%20BLOOD%20LINE.mp4",
-     "bytes": 204856302,
-     "seconds": 2891
-    }
-   ]
-  },
-  {
-   "slug": "beverly-hillbillies",
-   "title": "The Beverly Hillbillies",
-   "kind": "series",
-   "genre": "Comedy",
-   "note": "54 public-domain episodes, seasons 1-2",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/bevhill-s01e01-36",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "s01e01 The Clampetts Strike Oil",
-     "file": "s01e01-The-Clampetts-Strike-Oil.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e01-The-Clampetts-Strike-Oil.mp4",
-     "bytes": 195406971,
-     "seconds": 1526
-    },
-    {
-     "n": 2,
-     "title": "s01e02 Getting Settled",
-     "file": "s01e02-Getting-Settled.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e02-Getting-Settled.mp4",
-     "bytes": 209019962,
-     "seconds": 1580
-    },
-    {
-     "n": 3,
-     "title": "s01e03 Meanwhile Back At The Cabin",
-     "file": "s01e03_Meanwhile_Back_At_The_Cabin.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e03_Meanwhile_Back_At_The_Cabin.mp4",
-     "bytes": 234752811,
-     "seconds": 1504
-    },
-    {
-     "n": 4,
-     "title": "s01e04 The Clampetts Meet Mrs Drysdale",
-     "file": "s01e04-The-Clampetts-Meet-Mrs-Drysdale.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e04-The-Clampetts-Meet-Mrs-Drysdale.mp4",
-     "bytes": 205093947,
-     "seconds": 1576
-    },
-    {
-     "n": 5,
-     "title": "s01e05 Jed Buys Stock",
-     "file": "s01e05_Jed_Buys_Stock.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e05_Jed_Buys_Stock.mp4",
-     "bytes": 190428498,
-     "seconds": 1462
-    },
-    {
-     "n": 6,
-     "title": "s01e06 Trick Or Treat",
-     "file": "s01e06_Trick_Or_Treat.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e06_Trick_Or_Treat.mp4",
-     "bytes": 109906226,
-     "seconds": 1513
-    },
-    {
-     "n": 7,
-     "title": "s01e07 The Servants",
-     "file": "s01e07-The-Servants.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e07-The-Servants.mp4",
-     "bytes": 205008986,
-     "seconds": 1562
-    },
-    {
-     "n": 8,
-     "title": "s01e08 Jethro Goes to School",
-     "file": "s01e08-Jethro-Goes-to-School.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e08-Jethro-Goes-to-School.mp4",
-     "bytes": 206717548,
-     "seconds": 1581
-    },
-    {
-     "n": 9,
-     "title": "s01e09 Ellys First Date",
-     "file": "s01e09_Ellys_First_Date.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e09_Ellys_First_Date.mp4",
-     "bytes": 108680386,
-     "seconds": 1496
-    },
-    {
-     "n": 10,
-     "title": "s01e10 Pygmalion and Elly",
-     "file": "s01e10-Pygmalion-and-Elly.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e10-Pygmalion-and-Elly.mp4",
-     "bytes": 207921713,
-     "seconds": 1573
-    },
-    {
-     "n": 11,
-     "title": "s01e11 Elly Races Jethrine",
-     "file": "s01e11_Elly_Races_Jethrine.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e11_Elly_Races_Jethrine.mp4",
-     "bytes": 225984646,
-     "seconds": 1492
-    },
-    {
-     "n": 12,
-     "title": "s01e12 The Great Fued",
-     "file": "s01e12_The_Great_Fued.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e12_The_Great_Fued.mp4",
-     "bytes": 231662234,
-     "seconds": 1494
-    },
-    {
-     "n": 13,
-     "title": "s01e13 Home For Christmas",
-     "file": "s01e13_Home_For_Christmas.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e13_Home_For_Christmas.mp4",
-     "bytes": 222989700,
-     "seconds": 1508
-    },
-    {
-     "n": 14,
-     "title": "s01e14 No Place Like Home",
-     "file": "s01e14_No_Place_Like_Home.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e14_No_Place_Like_Home.mp4",
-     "bytes": 217709844,
-     "seconds": 1508
-    },
-    {
-     "n": 15,
-     "title": "s01e15 Jed Rescues Pearl",
-     "file": "s01e15_Jed_Rescues_Pearl.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e15_Jed_Rescues_Pearl.mp4",
-     "bytes": 237118662,
-     "seconds": 1495
-    },
-    {
-     "n": 16,
-     "title": "s01e16 Back To Californy",
-     "file": "s01e16_Back_To_Californy.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e16_Back_To_Californy.mp4",
-     "bytes": 233637028,
-     "seconds": 1496
-    },
-    {
-     "n": 17,
-     "title": "s01e17 Jeds Dilemma",
-     "file": "s01e17_Jeds_Dilemma.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e17_Jeds_Dilemma.mp4",
-     "bytes": 235717278,
-     "seconds": 1495
-    },
-    {
-     "n": 18,
-     "title": "s01e18 Jed Saves The Drysdales Marriage",
-     "file": "s01e18_Jed_Saves_The_Drysdales_Marriage.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e18_Jed_Saves_The_Drysdales_Marriage.mp4",
-     "bytes": 233317844,
-     "seconds": 1508
-    },
-    {
-     "n": 19,
-     "title": "s01e20 Jed Throws A WingDing",
-     "file": "s01e20_Jed_Throws_A_WingDing.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e20_Jed_Throws_A_WingDing.mp4",
-     "bytes": 183460732,
-     "seconds": 1391
-    },
-    {
-     "n": 20,
-     "title": "S01e21 jedPlaysSolomon",
-     "file": "S01e21_jedPlaysSolomon.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/S01e21_jedPlaysSolomon.mp4",
-     "bytes": 218948121,
-     "seconds": 1495
-    },
-    {
-     "n": 21,
-     "title": "s01e22 Duke Steals A Wife",
-     "file": "s01e22_Duke_Steals_A_Wife.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e22_Duke_Steals_A_Wife.mp4",
-     "bytes": 212844966,
-     "seconds": 1493
-    },
-    {
-     "n": 22,
-     "title": "s01e23 Jed Buys The Freeway",
-     "file": "s01e23_Jed_Buys_The_Freeway.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e23_Jed_Buys_The_Freeway.mp4",
-     "bytes": 108205921,
-     "seconds": 1490
-    },
-    {
-     "n": 23,
-     "title": "s01e24 Jed Becomes A Banker",
-     "file": "s01e24_Jed_Becomes_A_Banker.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e24_Jed_Becomes_A_Banker.mp4",
-     "bytes": 188376055,
-     "seconds": 1495
-    },
-    {
-     "n": 24,
-     "title": "s01e25 The Family Tree",
-     "file": "s01e25_The_Family_Tree.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e25_The_Family_Tree.mp4",
-     "bytes": 222869606,
-     "seconds": 1491
-    },
-    {
-     "n": 25,
-     "title": "s01e26 Jed Cuts The Family tree",
-     "file": "s01e26_Jed_Cuts_The_Family_tree.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e26_Jed_Cuts_The_Family_tree.mp4",
-     "bytes": 211405034,
-     "seconds": 1496
-    },
-    {
-     "n": 26,
-     "title": "s01e27 Grannys Spring Tonic",
-     "file": "s01e27-Grannys_Spring_Tonic.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e27-Grannys_Spring_Tonic.mp4",
-     "bytes": 171960478,
-     "seconds": 1528
-    },
-    {
-     "n": 27,
-     "title": "s01e28 Jed Pays His Income Tax",
-     "file": "s01e28_Jed_Pays_His_Income_Tax.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e28_Jed_Pays_His_Income_Tax.mp4",
-     "bytes": 109011647,
-     "seconds": 1501
-    },
-    {
-     "n": 28,
-     "title": "s01e29 The Clampetts And The Dodgers",
-     "file": "s01e29_The_Clampetts_And_The_Dodgers.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e29_The_Clampetts_And_The_Dodgers.mp4",
-     "bytes": 227027472,
-     "seconds": 1501
-    },
-    {
-     "n": 29,
-     "title": "s01e30 Duke Becomes A Father",
-     "file": "s01e30_Duke_Becomes_A_Father.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e30_Duke_Becomes_A_Father.mp4",
-     "bytes": 108860685,
-     "seconds": 1498
-    },
-    {
-     "n": 30,
-     "title": "s01e31 The Clampetts Entertain",
-     "file": "s01e31_The_Clampetts_Entertain.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e31_The_Clampetts_Entertain.mp4",
-     "bytes": 109436882,
-     "seconds": 1507
-    },
-    {
-     "n": 31,
-     "title": "s01e32 The Clampetts In Court",
-     "file": "s01e32-The-Clampetts-In-Court.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e32-The-Clampetts-In-Court.mp4",
-     "bytes": 158901513,
-     "seconds": 1529
-    },
-    {
-     "n": 32,
-     "title": "s01e33 The Clampetts Get Psychoanalyzed",
-     "file": "s01e33_The_Clampetts_Get_Psychoanalyzed.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e33_The_Clampetts_Get_Psychoanalyzed.mp4",
-     "bytes": 227972427,
-     "seconds": 1511
-    },
-    {
-     "n": 33,
-     "title": "s01e34 The Psychiatrist Gets Clampetted",
-     "file": "s01e34_The_Psychiatrist_Gets_Clampetted.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e34_The_Psychiatrist_Gets_Clampetted.mp4",
-     "bytes": 109016249,
-     "seconds": 1500
-    },
-    {
-     "n": 34,
-     "title": "s01e35 Elly Becomes A Secretary",
-     "file": "s01e35_Elly_Becomes_A_Secretary.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e35_Elly_Becomes_A_Secretary.mp4",
-     "bytes": 218457151,
-     "seconds": 1496
-    },
-    {
-     "n": 35,
-     "title": "s01e36 Jethros Friend",
-     "file": "s01e36_Jethros_Friend.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s01e36_Jethros_Friend.mp4",
-     "bytes": 238416599,
-     "seconds": 1497
-    },
-    {
-     "n": 36,
-     "title": "s02e01 Jed Gets The Misery",
-     "file": "s02e01_Jed_Gets_The_Misery.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e01_Jed_Gets_The_Misery.mp4",
-     "bytes": 219224761,
-     "seconds": 1513
-    },
-    {
-     "n": 37,
-     "title": "s02e02 Hair Raising Holiday",
-     "file": "s02e02_Hair-Raising_Holiday.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e02_Hair-Raising_Holiday.mp4",
-     "bytes": 109120155,
-     "seconds": 1502
-    },
-    {
-     "n": 38,
-     "title": "s02e03 Grannys Garden",
-     "file": "s02e03_Grannys_Garden.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e03_Grannys_Garden.mp4",
-     "bytes": 109366103,
-     "seconds": 1505
-    },
-    {
-     "n": 39,
-     "title": "s02e04 Elly Starts to School",
-     "file": "s02e04_Elly_Starts_to_School.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e04_Elly_Starts_to_School.mp4",
-     "bytes": 84848554,
-     "seconds": 1440
-    },
-    {
-     "n": 40,
-     "title": "s02e05 The Clampett Look",
-     "file": "s02e05_The_Clampett_Look.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e05_The_Clampett_Look.mp4",
-     "bytes": 109201115,
-     "seconds": 1503
-    },
-    {
-     "n": 41,
-     "title": "s02e06 Jethros First Love",
-     "file": "s02e06_Jethros_First_Love.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e06_Jethros_First_Love.mp4",
-     "bytes": 218827523,
-     "seconds": 1491
-    },
-    {
-     "n": 42,
-     "title": "s02e07 Chickadee Returns",
-     "file": "s02e07_Chickadee_Returns.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e07_Chickadee_Returns.mp4",
-     "bytes": 107758005,
-     "seconds": 1484
-    },
-    {
-     "n": 43,
-     "title": "s02e08 The Clampetts Are Overdrawn",
-     "file": "s02e08_The_Clampetts_Are_Overdrawn.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e08_The_Clampetts_Are_Overdrawn.mp4",
-     "bytes": 108726837,
-     "seconds": 1496
-    },
-    {
-     "n": 44,
-     "title": "s02e09 The Clampetts Go Hollywood",
-     "file": "s02e09_The_Clampetts_Go_Hollywood.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e09_The_Clampetts_Go_Hollywood.mp4",
-     "bytes": 108089957,
-     "seconds": 1488
-    },
-    {
-     "n": 45,
-     "title": "s02e10 Turkey Day",
-     "file": "s02e10_Turkey_Day.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e10_Turkey_Day.mp4",
-     "bytes": 109141473,
-     "seconds": 1502
-    },
-    {
-     "n": 46,
-     "title": "s02e11 The Garden Party",
-     "file": "s02e11_The_Garden_Party.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e11_The_Garden_Party.mp4",
-     "bytes": 206616100,
-     "seconds": 1495
-    },
-    {
-     "n": 47,
-     "title": "s02e12 EllyNeedsAMaw",
-     "file": "s02e12-EllyNeedsAMaw.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e12-EllyNeedsAMaw.mp4",
-     "bytes": 152255425,
-     "seconds": 1517
-    },
-    {
-     "n": 48,
-     "title": "s02e13 The Clampetts Get Culture",
-     "file": "s02e13_The_Clampetts_Get_Culture.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e13_The_Clampetts_Get_Culture.mp4",
-     "bytes": 191744292,
-     "seconds": 1504
-    },
-    {
-     "n": 49,
-     "title": "s02e14 Christmas At The Clampetts",
-     "file": "s02e14_Christmas_At_The_Clampetts.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e14_Christmas_At_The_Clampetts.mp4",
-     "bytes": 108592385,
-     "seconds": 1495
-    },
-    {
-     "n": 50,
-     "title": "s02e15 A Man For Elly",
-     "file": "s02e15_A_Man_For_Elly.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e15_A_Man_For_Elly.mp4",
-     "bytes": 99145895,
-     "seconds": 1434
-    },
-    {
-     "n": 51,
-     "title": "s02e16 The Giant JackRabbit",
-     "file": "s02e16_The_Giant_JackRabbit.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e16_The_Giant_JackRabbit.mp4",
-     "bytes": 197568900,
-     "seconds": 1493
-    },
-    {
-     "n": 52,
-     "title": "s02e17 The Girl From Home",
-     "file": "s02e17_The_Girl_From_Home.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e17_The_Girl_From_Home.mp4",
-     "bytes": 236545354,
-     "seconds": 1520
-    },
-    {
-     "n": 53,
-     "title": "s02e18 Lafe Lingers On",
-     "file": "s02e18_Lafe_Lingers_On.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e18_Lafe_Lingers_On.mp4",
-     "bytes": 72525799,
-     "seconds": 1471
-    },
-    {
-     "n": 54,
-     "title": "s02e19 The Race For Queen",
-     "file": "s02e19_The_Race_For_Queen.mp4",
-     "url": "https://archive.org/download/bevhill-s01e01-36/s02e19_The_Race_For_Queen.mp4",
-     "bytes": 198807482,
-     "seconds": 1494
-    }
-   ]
-  },
-  {
-   "slug": "kit-carson",
-   "title": "The Adventures of Kit Carson",
-   "kind": "series",
-   "genre": "Western",
-   "note": "29 public-domain episodes",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/theadventuresofkitcarson",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "Kit Carson s01e03",
-     "file": "s01e03.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e03.mp4",
-     "bytes": 92608325,
-     "seconds": 1543
-    },
-    {
-     "n": 2,
-     "title": "Kit Carson s01e05",
-     "file": "s01e05.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e05.mp4",
-     "bytes": 94119517,
-     "seconds": 1526
-    },
-    {
-     "n": 3,
-     "title": "Kit Carson s01e07",
-     "file": "s01e07.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e07.mp4",
-     "bytes": 86967295,
-     "seconds": 1519
-    },
-    {
-     "n": 4,
-     "title": "Kit Carson s01e08",
-     "file": "s01e08.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e08.mp4",
-     "bytes": 95315338,
-     "seconds": 1490
-    },
-    {
-     "n": 5,
-     "title": "Kit Carson s01e09",
-     "file": "s01e09.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e09.mp4",
-     "bytes": 96032659,
-     "seconds": 1522
-    },
-    {
-     "n": 6,
-     "title": "Kit Carson s01e10",
-     "file": "s01e10.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e10.mp4",
-     "bytes": 105142925,
-     "seconds": 1510
-    },
-    {
-     "n": 7,
-     "title": "Kit Carson s01e12",
-     "file": "s01e12.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e12.mp4",
-     "bytes": 82122451,
-     "seconds": 1531
-    },
-    {
-     "n": 8,
-     "title": "Kit Carson s01e14",
-     "file": "s01e14.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e14.mp4",
-     "bytes": 97845330,
-     "seconds": 1539
-    },
-    {
-     "n": 9,
-     "title": "Kit Carson s01e15",
-     "file": "s01e15.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e15.mp4",
-     "bytes": 99574925,
-     "seconds": 1511
-    },
-    {
-     "n": 10,
-     "title": "Kit Carson s01e16",
-     "file": "s01e16.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e16.mp4",
-     "bytes": 91346142,
-     "seconds": 1542
-    },
-    {
-     "n": 11,
-     "title": "Kit Carson s01e19",
-     "file": "s01e19.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e19.mp4",
-     "bytes": 95606035,
-     "seconds": 1518
-    },
-    {
-     "n": 12,
-     "title": "Kit Carson s01e20",
-     "file": "s01e20.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e20.mp4",
-     "bytes": 101292081,
-     "seconds": 1547
-    },
-    {
-     "n": 13,
-     "title": "Kit Carson s01e21",
-     "file": "s01e21.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e21.mp4",
-     "bytes": 98364125,
-     "seconds": 1512
-    },
-    {
-     "n": 14,
-     "title": "Kit Carson s01e23",
-     "file": "s01e23.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s01e23.mp4",
-     "bytes": 85737517,
-     "seconds": 1527
-    },
-    {
-     "n": 15,
-     "title": "Kit Carson s02e02",
-     "file": "s02e02.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e02.mp4",
-     "bytes": 100430059,
-     "seconds": 1509
-    },
-    {
-     "n": 16,
-     "title": "Kit Carson s02e03",
-     "file": "s02e03.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e03.mp4",
-     "bytes": 115006301,
-     "seconds": 1768
-    },
-    {
-     "n": 17,
-     "title": "Kit Carson s02e07",
-     "file": "s02e07.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e07.mp4",
-     "bytes": 91657031,
-     "seconds": 1529
-    },
-    {
-     "n": 18,
-     "title": "Kit Carson s02e08",
-     "file": "s02e08.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e08.mp4",
-     "bytes": 98069673,
-     "seconds": 1523
-    },
-    {
-     "n": 19,
-     "title": "Kit Carson s02e09",
-     "file": "s02e09.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e09.mp4",
-     "bytes": 115278749,
-     "seconds": 1762
-    },
-    {
-     "n": 20,
-     "title": "Kit Carson s02e10",
-     "file": "s02e10.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e10.mp4",
-     "bytes": 93928537,
-     "seconds": 1528
-    },
-    {
-     "n": 21,
-     "title": "Kit Carson s02e11",
-     "file": "s02e11.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e11.mp4",
-     "bytes": 120947015,
-     "seconds": 1761
-    },
-    {
-     "n": 22,
-     "title": "Kit Carson s02e12",
-     "file": "s02e12.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e12.mp4",
-     "bytes": 88271099,
-     "seconds": 1548
-    },
-    {
-     "n": 23,
-     "title": "Kit Carson s02e13",
-     "file": "s02e13.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e13.mp4",
-     "bytes": 99443505,
-     "seconds": 1533
-    },
-    {
-     "n": 24,
-     "title": "Kit Carson s02e15",
-     "file": "s02e15.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e15.mp4",
-     "bytes": 84958715,
-     "seconds": 1501
-    },
-    {
-     "n": 25,
-     "title": "Kit Carson s02e16",
-     "file": "s02e16.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e16.mp4",
-     "bytes": 101651705,
-     "seconds": 1507
-    },
-    {
-     "n": 26,
-     "title": "Kit Carson s02e18",
-     "file": "s02e18.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e18.mp4",
-     "bytes": 99398464,
-     "seconds": 1524
-    },
-    {
-     "n": 27,
-     "title": "Kit Carson s02e22",
-     "file": "s02e22.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e22.mp4",
-     "bytes": 110135484,
-     "seconds": 1535
-    },
-    {
-     "n": 28,
-     "title": "Kit Carson s02e23",
-     "file": "s02e23.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e23.mp4",
-     "bytes": 86560029,
-     "seconds": 1487
-    },
-    {
-     "n": 29,
-     "title": "Kit Carson s02e24",
-     "file": "s02e24.mp4",
-     "url": "https://archive.org/download/theadventuresofkitcarson/s02e24.mp4",
-     "bytes": 81380167,
-     "seconds": 1544
-    }
-   ]
-  },
-  {
-   "slug": "roy-rogers-show",
-   "title": "The Roy Rogers Show",
-   "kind": "series",
-   "genre": "Western",
-   "note": "Public-domain episodes",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/theroyrogersshow",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "The Roy Rogers Show s01e01 Jailbreak",
-     "file": "The Roy Rogers Show s01e01 Jailbreak.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e01%20Jailbreak.mp4",
-     "bytes": 504312085,
-     "seconds": 1555
-    },
-    {
-     "n": 2,
-     "title": "The Roy Rogers Show s01e03 The Set Up",
-     "file": "The Roy Rogers Show s01e03 The Set-Up.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e03%20The%20Set-Up.mp4",
-     "bytes": 395038402,
-     "seconds": 1531
-    },
-    {
-     "n": 3,
-     "title": "The Roy Rogers Show s01e04 The Treasure of Howling Dog Canyon",
-     "file": "The Roy Rogers Show s01e04 The Treasure of Howling Dog Canyon.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e04%20The%20Treasure%20of%20Howling%20Dog%20Canyon.mp4",
-     "bytes": 358936003,
-     "seconds": 1540
-    },
-    {
-     "n": 4,
-     "title": "The Roy Rogers Show s01e05 The Train Robbery",
-     "file": "The Roy Rogers Show s01e05 The Train Robbery.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e05%20The%20Train%20Robbery.mp4",
-     "bytes": 478273170,
-     "seconds": 1542
-    },
-    {
-     "n": 5,
-     "title": "The Roy Rogers Show s01e06 Badman's Brother",
-     "file": "The Roy Rogers Show s01e06 Badman's Brother.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e06%20Badman%27s%20Brother.mp4",
-     "bytes": 324617805,
-     "seconds": 1557
-    },
-    {
-     "n": 6,
-     "title": "The Roy Rogers Show s01e07 The Outlaws Girl",
-     "file": "The Roy Rogers Show s01e07 The Outlaws Girl.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e07%20The%20Outlaws%20Girl.mp4",
-     "bytes": 323475091,
-     "seconds": 1543
-    },
-    {
-     "n": 7,
-     "title": "The Roy Rogers Show s01e08 Desert Fugitive",
-     "file": "The Roy Rogers Show s01e08 Desert Fugitive.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e08%20Desert%20Fugitive.mp4",
-     "bytes": 296606423,
-     "seconds": 1555
-    },
-    {
-     "n": 8,
-     "title": "The Roy Rogers Show s01e09 Outlaws Town",
-     "file": "The Roy Rogers Show s01e09 Outlaws Town.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e09%20Outlaws%20Town.mp4",
-     "bytes": 381355036,
-     "seconds": 1506
-    },
-    {
-     "n": 9,
-     "title": "The Roy Rogers Show s01e10 Unwilling Outlaw",
-     "file": "The Roy Rogers Show s01e10 Unwilling Outlaw.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e10%20Unwilling%20Outlaw.mp4",
-     "bytes": 442260038,
-     "seconds": 1466
-    },
-    {
-     "n": 10,
-     "title": "The Roy Rogers Show s01e11 Dead Mens Hiills",
-     "file": "The Roy Rogers Show s01e11 Dead Mens Hiills.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e11%20Dead%20Mens%20Hiills.mp4",
-     "bytes": 350319509,
-     "seconds": 1547
-    },
-    {
-     "n": 11,
-     "title": "The Roy Rogers Show s01e12 The Ministers Son",
-     "file": "The Roy Rogers Show s01e12 The Ministers Son.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e12%20The%20Ministers%20Son.mp4",
-     "bytes": 335079002,
-     "seconds": 1523
-    },
-    {
-     "n": 12,
-     "title": "The Roy Rogers Show s01e13 Ghost Gulch",
-     "file": "The Roy Rogers Show s01e13 Ghost Gulch.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e13%20Ghost%20Gulch.mp4",
-     "bytes": 338185911,
-     "seconds": 1545
-    },
-    {
-     "n": 13,
-     "title": "The Roy Rogers Show s01e14 Ride in the Death Wagon",
-     "file": "The Roy Rogers Show s01e14 Ride in the Death Wagon.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e14%20Ride%20in%20the%20Death%20Wagon.mp4",
-     "bytes": 381650406,
-     "seconds": 1548
-    },
-    {
-     "n": 14,
-     "title": "The Roy Rogers Show s01e15 Peril from the Past",
-     "file": "The Roy Rogers Show s01e15 Peril from the Past.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e15%20Peril%20from%20the%20Past.mp4",
-     "bytes": 307215829,
-     "seconds": 1538
-    },
-    {
-     "n": 15,
-     "title": "The Roy Rogers Show s01e18 The Hermits Secret",
-     "file": "The Roy Rogers Show s01e18 The Hermits Secret.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e18%20The%20Hermits%20Secret.mp4",
-     "bytes": 337023581,
-     "seconds": 1506
-    },
-    {
-     "n": 16,
-     "title": "The Roy Rogers Show s01e20 Ghost Town Gold",
-     "file": "The Roy Rogers Show s01e20 Ghost Town Gold.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e20%20Ghost%20Town%20Gold.mp4",
-     "bytes": 390617292,
-     "seconds": 1545
-    },
-    {
-     "n": 17,
-     "title": "The Roy Rogers Show s01e23 Flying Bullets",
-     "file": "The Roy Rogers Show s01e23 Flying Bullets.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s01e23%20Flying%20Bullets.mp4",
-     "bytes": 429806175,
-     "seconds": 1551
-    },
-    {
-     "n": 18,
-     "title": "The Roy Rogers Show s02e01 Death Medicine",
-     "file": "The Roy Rogers Show s02e01 Death Medicine.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e01%20Death%20Medicine.mp4",
-     "bytes": 412885572,
-     "seconds": 1549
-    },
-    {
-     "n": 19,
-     "title": "The Roy Rogers Show s02e05 Go for Your Gun",
-     "file": "The Roy Rogers Show s02e05 Go for Your Gun.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e05%20Go%20for%20Your%20Gun.mp4",
-     "bytes": 572212455,
-     "seconds": 1536
-    },
-    {
-     "n": 20,
-     "title": "The Roy Rogers Show s02e07 Blind Justice",
-     "file": "The Roy Rogers Show s02e07 Blind Justice.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e07%20Blind%20Justice.mp4",
-     "bytes": 438666521,
-     "seconds": 1555
-    },
-    {
-     "n": 21,
-     "title": "The Roy Rogers Show s02e08 The Knockout",
-     "file": "The Roy Rogers Show s02e08 The Knockout.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e08%20The%20Knockout.mp4",
-     "bytes": 444105834,
-     "seconds": 1556
-    },
-    {
-     "n": 22,
-     "title": "The Roy Rogers Show s02e09 Run A Round",
-     "file": "The Roy Rogers Show s02e09 Run-A-Round.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e09%20Run-A-Round.mp4",
-     "bytes": 351225263,
-     "seconds": 1555
-    },
-    {
-     "n": 23,
-     "title": "The Roy Rogers Show s02e10 Phantom Rustlers",
-     "file": "The Roy Rogers Show s02e10 Phantom Rustlers.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e10%20Phantom%20Rustlers.mp4",
-     "bytes": 449704988,
-     "seconds": 1557
-    },
-    {
-     "n": 24,
-     "title": "The Roy Rogers Show s02e11 Loaded Guns",
-     "file": "The Roy Rogers Show s02e11 Loaded Guns.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e11%20Loaded%20Guns.mp4",
-     "bytes": 338121618,
-     "seconds": 1553
-    },
-    {
-     "n": 25,
-     "title": "The Roy Rogers Show s02e15 Money to Burn",
-     "file": "The Roy Rogers Show s02e15 Money to Burn.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s02e15%20Money%20to%20Burn.mp4",
-     "bytes": 403056393,
-     "seconds": 1544
-    },
-    {
-     "n": 26,
-     "title": "The Roy Rogers Show s03e01 Milliner from Medicine Creek",
-     "file": "The Roy Rogers Show s03e01 Milliner from Medicine Creek.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s03e01%20Milliner%20from%20Medicine%20Creek.mp4",
-     "bytes": 382508745,
-     "seconds": 1537
-    },
-    {
-     "n": 27,
-     "title": "The Roy Rogers Show s03e03 Outlaws of Paradise Valley",
-     "file": "The Roy Rogers Show s03e03 Outlaws of Paradise Valley.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s03e03%20Outlaws%20of%20Paradise%20Valley.mp4",
-     "bytes": 494688326,
-     "seconds": 1546
-    },
-    {
-     "n": 28,
-     "title": "The Roy Rogers Show s03e06 M Stands for Murder",
-     "file": "The Roy Rogers Show s03e06 M Stands for Murder.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s03e06%20M%20Stands%20for%20Murder.mp4",
-     "bytes": 579560756,
-     "seconds": 1537
-    },
-    {
-     "n": 29,
-     "title": "The Roy Rogers Show s03e11 The Secret of Indian Gap",
-     "file": "The Roy Rogers Show s03e11 The Secret of Indian Gap.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s03e11%20The%20Secret%20of%20Indian%20Gap.mp4",
-     "bytes": 369659379,
-     "seconds": 1555
-    },
-    {
-     "n": 30,
-     "title": "The Roy Rogers Show s04e01 The Lady Killer",
-     "file": "The Roy Rogers Show s04e01 The Lady Killer.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e01%20The%20Lady%20Killer.mp4",
-     "bytes": 403574440,
-     "seconds": 1556
-    },
-    {
-     "n": 31,
-     "title": "The Roy Rogers Show s04e06 Hard Luck Story",
-     "file": "The Roy Rogers Show s04e06 Hard Luck Story.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e06%20Hard%20Luck%20Story.mp4",
-     "bytes": 349408233,
-     "seconds": 1515
-    },
-    {
-     "n": 32,
-     "title": "The Roy Rogers Show s04e07 Boys Day at Paradise Valley",
-     "file": "The Roy Rogers Show s04e07 Boys Day at Paradise Valley.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e07%20Boys%20Day%20at%20Paradise%20Valley.mp4",
-     "bytes": 460906253,
-     "seconds": 1432
-    },
-    {
-     "n": 33,
-     "title": "The Roy Rogers Show s04e08 Bad Neighbors",
-     "file": "The Roy Rogers Show s04e08 Bad Neighbors.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e08%20Bad%20Neighbors.mp4",
-     "bytes": 421843650,
-     "seconds": 1738
-    },
-    {
-     "n": 34,
-     "title": "The Roy Rogers Show s04e10 Hidden Treasures",
-     "file": "The Roy Rogers Show s04e10 Hidden Treasures.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e10%20Hidden%20Treasures.mp4",
-     "bytes": 245266447,
-     "seconds": 1309
-    },
-    {
-     "n": 35,
-     "title": "The Roy Rogers Show s04e12 The Big Chance",
-     "file": "The Roy Rogers Show s04e12 The Big Chance.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e12%20The%20Big%20Chance.mp4",
-     "bytes": 421057952,
-     "seconds": 1558
-    },
-    {
-     "n": 36,
-     "title": "The Roy Rogers Show s04e14 Dead End Trail",
-     "file": "The Roy Rogers Show s04e14 Dead End Trail.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e14%20Dead%20End%20Trail.mp4",
-     "bytes": 384275807,
-     "seconds": 1246
-    },
-    {
-     "n": 37,
-     "title": "The Roy Rogers Show s04e15 Born Fugitive",
-     "file": "The Roy Rogers Show s04e15 Born Fugitive.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e15%20Born%20Fugitive.mp4",
-     "bytes": 378114358,
-     "seconds": 1240
-    },
-    {
-     "n": 38,
-     "title": "The Roy Rogers Show s04e16 Quick Draw",
-     "file": "The Roy Rogers Show s04e16 Quick Draw.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s04e16%20Quick%20Draw.mp4",
-     "bytes": 395962872,
-     "seconds": 1514
-    },
-    {
-     "n": 39,
-     "title": "The Roy Rogers Show s05e01 And Sudden Death",
-     "file": "The Roy Rogers Show s05e01 And Sudden Death.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s05e01%20And%20Sudden%20Death.mp4",
-     "bytes": 545595770,
-     "seconds": 1523
-    },
-    {
-     "n": 40,
-     "title": "The Roy Rogers Show s05e02 Ranch War",
-     "file": "The Roy Rogers Show s05e02 Ranch War.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s05e02%20Ranch%20War.mp4",
-     "bytes": 552955271,
-     "seconds": 1543
-    },
-    {
-     "n": 41,
-     "title": "The Roy Rogers Show s05e08 Ambush",
-     "file": "The Roy Rogers Show s05e08 Ambush.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s05e08%20Ambush.mp4",
-     "bytes": 689125414,
-     "seconds": 1302
-    },
-    {
-     "n": 42,
-     "title": "The Roy Rogers Show s05e09 Money is Dangerous",
-     "file": "The Roy Rogers Show s05e09 Money is Dangerous.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s05e09%20Money%20is%20Dangerous.mp4",
-     "bytes": 435863277,
-     "seconds": 1549
-    },
-    {
-     "n": 43,
-     "title": "The Roy Rogers Show s05e11 Horse Crazy",
-     "file": "The Roy Rogers Show s05e11 Horse Crazy.mp4",
-     "url": "https://archive.org/download/theroyrogersshow/The%20Roy%20Rogers%20Show%20s05e11%20Horse%20Crazy.mp4",
-     "bytes": 487074690,
-     "seconds": 1542
-    }
-   ]
-  },
-  {
-   "slug": "cisco-kid",
-   "title": "The Cisco Kid",
-   "kind": "series",
-   "genre": "Western",
-   "note": "Public-domain episodes",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/TheCiscoKidpublicdomain",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "The Cisco Kid s01e01",
-     "file": "The_Cisco_Kid_s01e01.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e01.mp4",
-     "bytes": 102102448,
-     "seconds": 1463
-    },
-    {
-     "n": 2,
-     "title": "The Cisco Kid s01e03",
-     "file": "The_Cisco_Kid_s01e03.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e03.mp4",
-     "bytes": 127131020,
-     "seconds": 1502
-    },
-    {
-     "n": 3,
-     "title": "The Cisco Kid s01e04",
-     "file": "The_Cisco_Kid_s01e04.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e04.mp4",
-     "bytes": 121305260,
-     "seconds": 1490
-    },
-    {
-     "n": 4,
-     "title": "The Cisco Kid s01e05",
-     "file": "The_Cisco_Kid_s01e05.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e05.mp4",
-     "bytes": 117154062,
-     "seconds": 1599
-    },
-    {
-     "n": 5,
-     "title": "The Cisco Kid s01e06",
-     "file": "The_Cisco_Kid_s01e06.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e06.mp4",
-     "bytes": 128882032,
-     "seconds": 1487
-    },
-    {
-     "n": 6,
-     "title": "The Cisco Kid s01e07",
-     "file": "The_Cisco_Kid_s01e07.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e07.mp4",
-     "bytes": 98093377,
-     "seconds": 1441
-    },
-    {
-     "n": 7,
-     "title": "The Cisco Kid s01e08",
-     "file": "The_Cisco_Kid_s01e08.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e08.mp4",
-     "bytes": 114928531,
-     "seconds": 1472
-    },
-    {
-     "n": 8,
-     "title": "The Cisco Kid s01e09",
-     "file": "The_Cisco_Kid_s01e09.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e09.mp4",
-     "bytes": 111004852,
-     "seconds": 1483
-    },
-    {
-     "n": 9,
-     "title": "The Cisco Kid s01e10",
-     "file": "The_Cisco_Kid_s01e10.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e10.mp4",
-     "bytes": 105853870,
-     "seconds": 1583
-    },
-    {
-     "n": 10,
-     "title": "The Cisco Kid s01e12",
-     "file": "The_Cisco_Kid_s01e12.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e12.mp4",
-     "bytes": 71030421,
-     "seconds": 1513
-    },
-    {
-     "n": 11,
-     "title": "The Cisco Kid s01e15",
-     "file": "The_Cisco_Kid_s01e15.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e15.mp4",
-     "bytes": 121803758,
-     "seconds": 1500
-    },
-    {
-     "n": 12,
-     "title": "The Cisco Kid s01e16",
-     "file": "The_Cisco_Kid_s01e16.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e16.mp4",
-     "bytes": 120650059,
-     "seconds": 1500
-    },
-    {
-     "n": 13,
-     "title": "The Cisco Kid s01e17",
-     "file": "The_Cisco_Kid_s01e17.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e17.mp4",
-     "bytes": 111871731,
-     "seconds": 1482
-    },
-    {
-     "n": 14,
-     "title": "The Cisco Kid s01e18",
-     "file": "The_Cisco_Kid_s01e18.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e18.mp4",
-     "bytes": 124426995,
-     "seconds": 1493
-    },
-    {
-     "n": 15,
-     "title": "The Cisco Kid s01e19",
-     "file": "The_Cisco_Kid_s01e19.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e19.mp4",
-     "bytes": 119331926,
-     "seconds": 1469
-    },
-    {
-     "n": 16,
-     "title": "The Cisco Kid s01e20",
-     "file": "The_Cisco_Kid_s01e20.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e20.mp4",
-     "bytes": 109789338,
-     "seconds": 1491
-    },
-    {
-     "n": 17,
-     "title": "The Cisco Kid s01e21",
-     "file": "The_Cisco_Kid_s01e21.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e21.mp4",
-     "bytes": 127913229,
-     "seconds": 1481
-    },
-    {
-     "n": 18,
-     "title": "The Cisco Kid s01e22",
-     "file": "The_Cisco_Kid_s01e22.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e22.mp4",
-     "bytes": 117618507,
-     "seconds": 1499
-    },
-    {
-     "n": 19,
-     "title": "The Cisco Kid s01e23",
-     "file": "The_Cisco_Kid_s01e23.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e23.mp4",
-     "bytes": 117536961,
-     "seconds": 1479
-    },
-    {
-     "n": 20,
-     "title": "The Cisco Kid s01e24",
-     "file": "The_Cisco_Kid_s01e24.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e24.mp4",
-     "bytes": 118768243,
-     "seconds": 1492
-    },
-    {
-     "n": 21,
-     "title": "The Cisco Kid s01e26",
-     "file": "The_Cisco_Kid_s01e26.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s01e26.mp4",
-     "bytes": 112984091,
-     "seconds": 1492
-    },
-    {
-     "n": 22,
-     "title": "The Cisco Kid s02e01",
-     "file": "The_Cisco_Kid_s02e01.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e01.mp4",
-     "bytes": 128427661,
-     "seconds": 1499
-    },
-    {
-     "n": 23,
-     "title": "The Cisco Kid s02e02",
-     "file": "The_Cisco_Kid_s02e02.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e02.mp4",
-     "bytes": 107528920,
-     "seconds": 1462
-    },
-    {
-     "n": 24,
-     "title": "The Cisco Kid s02e07",
-     "file": "The_Cisco_Kid_s02e07.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e07.mp4",
-     "bytes": 113397462,
-     "seconds": 1578
-    },
-    {
-     "n": 25,
-     "title": "The Cisco Kid s02e11",
-     "file": "The_Cisco_Kid_s02e11.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e11.mp4",
-     "bytes": 130338890,
-     "seconds": 1585
-    },
-    {
-     "n": 26,
-     "title": "The Cisco Kid s02e14",
-     "file": "The_Cisco_Kid_s02e14.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e14.mp4",
-     "bytes": 101113100,
-     "seconds": 1588
-    },
-    {
-     "n": 27,
-     "title": "The Cisco Kid s02e15",
-     "file": "The_Cisco_Kid_s02e15.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e15.mp4",
-     "bytes": 113613304,
-     "seconds": 1574
-    },
-    {
-     "n": 28,
-     "title": "The Cisco Kid s02e21",
-     "file": "The_Cisco_Kid_s02e21.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e21.mp4",
-     "bytes": 116281098,
-     "seconds": 1499
-    },
-    {
-     "n": 29,
-     "title": "The Cisco Kid s02e22",
-     "file": "The_Cisco_Kid_s02e22.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e22.mp4",
-     "bytes": 125452720,
-     "seconds": 1501
-    },
-    {
-     "n": 30,
-     "title": "The Cisco Kid s02e23",
-     "file": "The_Cisco_Kid_s02e23.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e23.mp4",
-     "bytes": 114162492,
-     "seconds": 1463
-    },
-    {
-     "n": 31,
-     "title": "The Cisco Kid s02e24",
-     "file": "The_Cisco_Kid_s02e24.mp4",
-     "url": "https://archive.org/download/TheCiscoKidpublicdomain/The_Cisco_Kid_s02e24.mp4",
-     "bytes": 85633276,
-     "seconds": 1582
-    }
-   ]
-  },
-  {
-   "slug": "annie-oakley",
-   "title": "Annie Oakley",
-   "kind": "series",
-   "genre": "Western",
-   "note": "Public-domain episodes",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/annieoakleys01",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "Annie Oakley s01e01 ANNIE AND THE BRASS COLLAR",
-     "file": "Annie Oakley s01e01-ANNIE AND THE BRASS COLLAR [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e01-ANNIE%20AND%20THE%20BRASS%20COLLAR%20%5B360p%5D.mp4",
-     "bytes": 95363716,
-     "seconds": 1489
-    },
-    {
-     "n": 2,
-     "title": "Annie Oakley s01e02 ANNIE TRUSTS A CONVICT",
-     "file": "Annie Oakley s01e02-ANNIE TRUSTS A CONVICT [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e02-ANNIE%20TRUSTS%20A%20CONVICT%20%5B360p%5D.mp4",
-     "bytes": 112699370,
-     "seconds": 1480
-    },
-    {
-     "n": 3,
-     "title": "Annie Oakley s01e03 GUNPLAY",
-     "file": "Annie Oakley s01e03-GUNPLAY [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e03-GUNPLAY%20%5B360p%5D.mp4",
-     "bytes": 101940981,
-     "seconds": 1492
-    },
-    {
-     "n": 4,
-     "title": "Annie Oakley s01e04 DUDE STAGECOACH",
-     "file": "Annie Oakley s01e04-DUDE STAGECOACH [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e04-DUDE%20STAGECOACH%20%5B360p%5D.mp4",
-     "bytes": 106216740,
-     "seconds": 1484
-    },
-    {
-     "n": 5,
-     "title": "Annie Oakley s01e05 AMBUSH CANYON",
-     "file": "Annie Oakley s01e05-AMBUSH CANYON [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e05-AMBUSH%20CANYON%20%5B360p%5D.mp4",
-     "bytes": 119699109,
-     "seconds": 1491
-    },
-    {
-     "n": 6,
-     "title": "Annie Oakley s01e06 ANNIE CALLS HER SHOTS",
-     "file": "Annie Oakley s01e06-ANNIE CALLS HER SHOTS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e06-ANNIE%20CALLS%20HER%20SHOTS%20%5B360p%5D.mp4",
-     "bytes": 102033322,
-     "seconds": 1497
-    },
-    {
-     "n": 7,
-     "title": "Annie Oakley s01e08 ANNIE AND THE SILVER ACE",
-     "file": "Annie Oakley s01e08-ANNIE AND THE SILVER ACE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e08-ANNIE%20AND%20THE%20SILVER%20ACE%20%5B360p%5D.mp4",
-     "bytes": 99526512,
-     "seconds": 1579
-    },
-    {
-     "n": 8,
-     "title": "Annie Oakley s01e09 ANNIE FINDS STRANGE TREASURE",
-     "file": "Annie Oakley s01e09-ANNIE FINDS STRANGE TREASURE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e09-ANNIE%20FINDS%20STRANGE%20TREASURE%20%5B360p%5D.mp4",
-     "bytes": 109922809,
-     "seconds": 1486
-    },
-    {
-     "n": 9,
-     "title": "Annie Oakley s01e11 VALLEY OF THE SHADOWS",
-     "file": "Annie Oakley s01e11-VALLEY OF THE SHADOWS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e11-VALLEY%20OF%20THE%20SHADOWS%20%5B360p%5D.mp4",
-     "bytes": 94930502,
-     "seconds": 1578
-    },
-    {
-     "n": 10,
-     "title": "Annie Oakley s01e12 ANNIE AND THE LILY MAID",
-     "file": "Annie Oakley s01e12-ANNIE AND THE LILY MAID [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e12-ANNIE%20AND%20THE%20LILY%20MAID%20%5B360p%5D.mp4",
-     "bytes": 111897405,
-     "seconds": 1477
-    },
-    {
-     "n": 11,
-     "title": "Annie Oakley s01e13 THE HARDROCK TRAIL",
-     "file": "Annie Oakley s01e13-THE HARDROCK TRAIL [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e13-THE%20HARDROCK%20TRAIL%20%5B360p%5D.mp4",
-     "bytes": 108978573,
-     "seconds": 1486
-    },
-    {
-     "n": 12,
-     "title": "Annie Oakley s01e14 ANNIE GETS HER MAN",
-     "file": "Annie Oakley s01e14-ANNIE GETS HER MAN [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e14-ANNIE%20GETS%20HER%20MAN%20%5B360p%5D.mp4",
-     "bytes": 99632192,
-     "seconds": 1476
-    },
-    {
-     "n": 13,
-     "title": "Annie Oakley s01e15 JUSTICE GUNS",
-     "file": "Annie Oakley s01e15-JUSTICE GUNS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e15-JUSTICE%20GUNS%20%5B360p%5D.mp4",
-     "bytes": 98673861,
-     "seconds": 1469
-    },
-    {
-     "n": 14,
-     "title": "Annie Oakley s01e16 ANNIE'S DESERT ADVENTURE",
-     "file": "Annie Oakley s01e16-ANNIE'S DESERT ADVENTURE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e16-ANNIE%27S%20DESERT%20ADVENTURE%20%5B360p%5D.mp4",
-     "bytes": 95850790,
-     "seconds": 1579
-    },
-    {
-     "n": 15,
-     "title": "Annie Oakley s01e18 ANNIE AND THE TEXAS SANDMAN",
-     "file": "Annie Oakley s01e18-ANNIE AND THE TEXAS SANDMAN [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e18-ANNIE%20AND%20THE%20TEXAS%20SANDMAN%20%5B360p%5D.mp4",
-     "bytes": 97436442,
-     "seconds": 1476
-    },
-    {
-     "n": 16,
-     "title": "Annie Oakley s01e19 ANNIE MEETS SOME TENDERFEET",
-     "file": "Annie Oakley s01e19-ANNIE MEETS SOME TENDERFEET [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e19-ANNIE%20MEETS%20SOME%20TENDERFEET%20%5B360p%5D.mp4",
-     "bytes": 104769520,
-     "seconds": 1730
-    },
-    {
-     "n": 17,
-     "title": "Annie Oakley s01e21 BULL'S EYE",
-     "file": "Annie Oakley s01e21-BULL'S EYE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e21-BULL%27S%20EYE%20%5B360p%5D.mp4",
-     "bytes": 125413867,
-     "seconds": 1496
-    },
-    {
-     "n": 18,
-     "title": "Annie Oakley s01e23 SHARPSHOOTING ANNIE",
-     "file": "Annie Oakley s01e23-SHARPSHOOTING ANNIE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e23-SHARPSHOOTING%20ANNIE%20%5B360p%5D.mp4",
-     "bytes": 107269708,
-     "seconds": 1483
-    },
-    {
-     "n": 19,
-     "title": "Annie Oakley s01e25 OUTLAW MESA",
-     "file": "Annie Oakley s01e25-OUTLAW MESA [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s01e25-OUTLAW%20MESA%20%5B360p%5D.mp4",
-     "bytes": 118367640,
-     "seconds": 1481
-    },
-    {
-     "n": 20,
-     "title": "Annie Oakley s02e02 THE TOMBOY",
-     "file": "Annie Oakley s02e02-THE TOMBOY [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e02-THE%20TOMBOY%20%5B360p%5D.mp4",
-     "bytes": 106727622,
-     "seconds": 1583
-    },
-    {
-     "n": 21,
-     "title": "Annie Oakley s02e04 ANNIE AND THE SIX O' SPADES",
-     "file": "Annie Oakley s02e04-ANNIE AND THE SIX O' SPADES [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e04-ANNIE%20AND%20THE%20SIX%20O%27%20SPADES%20%5B360p%5D.mp4",
-     "bytes": 108351839,
-     "seconds": 1496
-    },
-    {
-     "n": 22,
-     "title": "Annie Oakley s02e05 ESCAPE FROM DIABLO",
-     "file": "Annie Oakley s02e05-ESCAPE FROM DIABLO [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e05-ESCAPE%20FROM%20DIABLO%20%5B360p%5D.mp4",
-     "bytes": 141869517,
-     "seconds": 1581
-    },
-    {
-     "n": 23,
-     "title": "Annie Oakley s02e06 THE IRON SMOKE WAGON",
-     "file": "Annie Oakley s02e06-THE IRON SMOKE-WAGON [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e06-THE%20IRON%20SMOKE-WAGON%20%5B360p%5D.mp4",
-     "bytes": 131135549,
-     "seconds": 1492
-    },
-    {
-     "n": 24,
-     "title": "Annie Oakley s02e07 ANNIE AND THE CHINESE PUZZLE",
-     "file": "Annie Oakley s02e07-ANNIE AND THE CHINESE PUZZLE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e07-ANNIE%20AND%20THE%20CHINESE%20PUZZLE%20%5B360p%5D.mp4",
-     "bytes": 94574552,
-     "seconds": 1584
-    },
-    {
-     "n": 25,
-     "title": "Annie Oakley s02e11 DEAD MAN'S BLUFF",
-     "file": "Annie Oakley s02e11-DEAD MAN'S BLUFF [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e11-DEAD%20MAN%27S%20BLUFF%20%5B360p%5D.mp4",
-     "bytes": 92107029,
-     "seconds": 1586
-    },
-    {
-     "n": 26,
-     "title": "Annie Oakley s02e20 POWDER ROCK STAMPEDE",
-     "file": "Annie Oakley s02e20-POWDER ROCK STAMPEDE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s02e20-POWDER%20ROCK%20STAMPEDE%20%5B360p%5D.mp4",
-     "bytes": 124738129,
-     "seconds": 1575
-    },
-    {
-     "n": 27,
-     "title": "Annie Oakley s03e01 SUNDOWN STAGE",
-     "file": "Annie Oakley s03e01-SUNDOWN STAGE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e01-SUNDOWN%20STAGE%20%5B360p%5D.mp4",
-     "bytes": 117794276,
-     "seconds": 1585
-    },
-    {
-     "n": 28,
-     "title": "Annie Oakley s03e02 JOKER ON HORSEBACK",
-     "file": "Annie Oakley s03e02-JOKER ON HORSEBACK [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e02-JOKER%20ON%20HORSEBACK%20%5B360p%5D.mp4",
-     "bytes": 112374989,
-     "seconds": 1579
-    },
-    {
-     "n": 29,
-     "title": "Annie Oakley s03e03 A TALL TALE",
-     "file": "Annie Oakley s03e03-A TALL TALE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e03-A%20TALL%20TALE%20%5B360p%5D.mp4",
-     "bytes": 104818726,
-     "seconds": 1580
-    },
-    {
-     "n": 30,
-     "title": "Annie Oakley s03e04 ANNIE AND THE TWISTED TRAILS",
-     "file": "Annie Oakley s03e04-ANNIE AND THE TWISTED TRAILS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e04-ANNIE%20AND%20THE%20TWISTED%20TRAILS%20%5B360p%5D.mp4",
-     "bytes": 80404446,
-     "seconds": 1583
-    },
-    {
-     "n": 31,
-     "title": "Annie Oakley s03e06 ANNIE AND THE BICYCLE RIDERS",
-     "file": "Annie Oakley s03e06-ANNIE AND THE BICYCLE RIDERS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e06-ANNIE%20AND%20THE%20BICYCLE%20RIDERS%20%5B360p%5D.mp4",
-     "bytes": 98230108,
-     "seconds": 1482
-    },
-    {
-     "n": 32,
-     "title": "Annie Oakley s03e08 ANNIE AND THE FIRST PHONE",
-     "file": "Annie Oakley s03e08-ANNIE AND THE FIRST PHONE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e08-ANNIE%20AND%20THE%20FIRST%20PHONE%20%5B360p%5D.mp4",
-     "bytes": 117794411,
-     "seconds": 1563
-    },
-    {
-     "n": 33,
-     "title": "Annie Oakley s03e12 RENEGADE'S RETURN",
-     "file": "Annie Oakley s03e12-RENEGADE'S RETURN [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e12-RENEGADE%27S%20RETURN%20%5B360p%5D.mp4",
-     "bytes": 80959284,
-     "seconds": 1542
-    },
-    {
-     "n": 34,
-     "title": "Annie Oakley s03e14 ANNIE AND THE LEPRECHAUNS",
-     "file": "Annie Oakley s03e14-ANNIE AND THE LEPRECHAUNS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e14-ANNIE%20AND%20THE%20LEPRECHAUNS%20%5B360p%5D.mp4",
-     "bytes": 118489667,
-     "seconds": 1580
-    },
-    {
-     "n": 35,
-     "title": "Annie Oakley s03e15 DILEMMA AT DIABLO",
-     "file": "Annie Oakley s03e15-DILEMMA AT DIABLO [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e15-DILEMMA%20AT%20DIABLO%20%5B360p%5D.mp4",
-     "bytes": 123079713,
-     "seconds": 1572
-    },
-    {
-     "n": 36,
-     "title": "Annie Oakley s03e16 OUTLAW BRAND",
-     "file": "Annie Oakley s03e16-OUTLAW BRAND [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e16-OUTLAW%20BRAND%20%5B360p%5D.mp4",
-     "bytes": 127308331,
-     "seconds": 1577
-    },
-    {
-     "n": 37,
-     "title": "Annie Oakley s03e17 SHADOW AT SONOMA",
-     "file": "Annie Oakley s03e17-SHADOW AT SONOMA [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e17-SHADOW%20AT%20SONOMA%20%5B360p%5D.mp4",
-     "bytes": 116420513,
-     "seconds": 1583
-    },
-    {
-     "n": 38,
-     "title": "Annie Oakley s03e18 WESTERN PRIVATEER",
-     "file": "Annie Oakley s03e18-WESTERN PRIVATEER [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e18-WESTERN%20PRIVATEER%20%5B360p%5D.mp4",
-     "bytes": 136029299,
-     "seconds": 1577
-    },
-    {
-     "n": 39,
-     "title": "Annie Oakley s03e19 THE RECKLESS PRESS",
-     "file": "Annie Oakley s03e19-THE RECKLESS PRESS [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e19-THE%20RECKLESS%20PRESS%20%5B360p%5D.mp4",
-     "bytes": 106026910,
-     "seconds": 1574
-    },
-    {
-     "n": 40,
-     "title": "Annie Oakley s03e20 FLINT AND STEEL",
-     "file": "Annie Oakley s03e20-FLINT AND STEEL [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e20-FLINT%20AND%20STEEL%20%5B360p%5D.mp4",
-     "bytes": 107716864,
-     "seconds": 1573
-    },
-    {
-     "n": 41,
-     "title": "Annie Oakley s03e22 THE WACO KID",
-     "file": "Annie Oakley s03e22-THE WACO KID [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e22-THE%20WACO%20KID%20%5B360p%5D.mp4",
-     "bytes": 86899759,
-     "seconds": 1584
-    },
-    {
-     "n": 42,
-     "title": "Annie Oakley s03e23 THE SAGA OF CLEMENT O'TOOLE",
-     "file": "Annie Oakley s03e23-THE SAGA OF CLEMENT O'TOOLE [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e23-THE%20SAGA%20OF%20CLEMENT%20O%27TOOLE%20%5B360p%5D.mp4",
-     "bytes": 93951618,
-     "seconds": 1585
-    },
-    {
-     "n": 43,
-     "title": "Annie Oakley s03e25 ANNIE RIDES THE NAVAJO TRAIL",
-     "file": "Annie Oakley s03e25-ANNIE RIDES THE NAVAJO TRAIL [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e25-ANNIE%20RIDES%20THE%20NAVAJO%20TRAIL%20%5B360p%5D.mp4",
-     "bytes": 83868441,
-     "seconds": 1585
-    },
-    {
-     "n": 44,
-     "title": "Annie Oakley s03e26 ANNIE RINGS THE BELL",
-     "file": "Annie Oakley s03e26-ANNIE RINGS THE BELL [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e26-ANNIE%20RINGS%20THE%20BELL%20%5B360p%5D.mp4",
-     "bytes": 126139867,
-     "seconds": 1582
-    },
-    {
-     "n": 45,
-     "title": "Annie Oakley s03e27 SANTA WEARS A GUN",
-     "file": "Annie Oakley s03e27-SANTA WEARS A GUN [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e27-SANTA%20WEARS%20A%20GUN%20%5B360p%5D.mp4",
-     "bytes": 117970632,
-     "seconds": 1576
-    },
-    {
-     "n": 46,
-     "title": "Annie Oakley s03e28 AMATEUR OUTLAW",
-     "file": "Annie Oakley s03e28-AMATEUR OUTLAW [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e28-AMATEUR%20OUTLAW%20%5B360p%5D.mp4",
-     "bytes": 103325821,
-     "seconds": 1474
-    },
-    {
-     "n": 47,
-     "title": "Annie Oakley S03E30 TREASURE MAP",
-     "file": "Annie Oakley S03E30-TREASURE MAP [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20S03E30-TREASURE%20MAP%20%5B360p%5D.mp4",
-     "bytes": 100376877,
-     "seconds": 1580
-    },
-    {
-     "n": 48,
-     "title": "Annie Oakley s03e33 DUDE'S DECISION",
-     "file": "Annie Oakley s03e33-DUDE'S DECISION [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e33-DUDE%27S%20DECISION%20%5B360p%5D.mp4",
-     "bytes": 124273789,
-     "seconds": 1579
-    },
-    {
-     "n": 49,
-     "title": "Annie Oakley s03e34 THE DUTCH GUNMAKER",
-     "file": "Annie Oakley s03e34-THE DUTCH GUNMAKER [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e34-THE%20DUTCH%20GUNMAKER%20%5B360p%5D.mp4",
-     "bytes": 101461057,
-     "seconds": 1555
-    },
-    {
-     "n": 50,
-     "title": "Annie Oakley s03e35 DESPERATE MEN",
-     "file": "Annie Oakley s03e35-DESPERATE MEN [360p].mp4",
-     "url": "https://archive.org/download/annieoakleys01/Annie%20Oakley%20s03e35-DESPERATE%20MEN%20%5B360p%5D.mp4",
-     "bytes": 128252585,
-     "seconds": 1577
-    }
-   ]
-  },
-  {
-   "slug": "sherlock-holmes",
-   "title": "The Adventures of Sherlock Holmes (1954)",
-   "kind": "series",
-   "genre": "Mystery",
-   "note": "39 public-domain episodes",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/SherlockHolmes1954",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "Sherlock Holmes 01 The Case of the Cunningham Heritage",
-     "file": "Sherlock Holmes 01 The Case of the Cunningham Heritage.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2001%20The%20Case%20of%20the%20Cunningham%20Heritage.mp4",
-     "bytes": 90088567,
-     "seconds": 1629
-    },
-    {
-     "n": 2,
-     "title": "Sherlock Holmes 02 The Case Of Lady Beryl",
-     "file": "Sherlock Holmes 02 The Case Of Lady Beryl.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2002%20The%20Case%20Of%20Lady%20Beryl.mp4",
-     "bytes": 91770878,
-     "seconds": 1613
-    },
-    {
-     "n": 3,
-     "title": "Sherlock Holmes 03 The Case of the Pennsylvania Gun",
-     "file": "Sherlock Holmes 03 The Case of the Pennsylvania Gun.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2003%20The%20Case%20of%20the%20Pennsylvania%20Gun.mp4",
-     "bytes": 88020190,
-     "seconds": 1594
-    },
-    {
-     "n": 4,
-     "title": "Sherlock Holmes 04 The Case Of The Texas Cowgirl",
-     "file": "Sherlock Holmes 04 The Case Of The Texas Cowgirl.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2004%20The%20Case%20Of%20The%20Texas%20Cowgirl.mp4",
-     "bytes": 114331389,
-     "seconds": 1623
-    },
-    {
-     "n": 5,
-     "title": "Sherlock Holmes 05 The Case Of The Belligerent Ghost",
-     "file": "Sherlock Holmes 05 The Case Of The Belligerent Ghost.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2005%20The%20Case%20Of%20The%20Belligerent%20Ghost.mp4",
-     "bytes": 94983025,
-     "seconds": 1604
-    },
-    {
-     "n": 6,
-     "title": "Sherlock Holmes 06 The Case Of The Shy Ballerina",
-     "file": "Sherlock Holmes 06 The Case Of The Shy Ballerina.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2006%20The%20Case%20Of%20The%20Shy%20Ballerina.mp4",
-     "bytes": 81745894,
-     "seconds": 1563
-    },
-    {
-     "n": 7,
-     "title": "Sherlock Holmes 07 The Case Of The Winthrop Legend",
-     "file": "Sherlock Holmes 07 The Case Of The Winthrop Legend.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2007%20The%20Case%20Of%20The%20Winthrop%20Legend.mp4",
-     "bytes": 78345864,
-     "seconds": 1615
-    },
-    {
-     "n": 8,
-     "title": "Sherlock Holmes 08 The Case Of The Blind Man's Bluff",
-     "file": "Sherlock Holmes 08 The Case Of The Blind Man's Bluff.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2008%20The%20Case%20Of%20The%20Blind%20Man%27s%20Bluff.mp4",
-     "bytes": 80545966,
-     "seconds": 1597
-    },
-    {
-     "n": 9,
-     "title": "Sherlock Holmes 09 The Case Of Harry Crocker",
-     "file": "Sherlock Holmes 09 The Case Of Harry Crocker.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2009%20The%20Case%20Of%20Harry%20Crocker.mp4",
-     "bytes": 75509412,
-     "seconds": 1567
-    },
-    {
-     "n": 10,
-     "title": "Sherlock Holmes 10 Mother Hubbard",
-     "file": "Sherlock Holmes 10 Mother Hubbard.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2010%20Mother%20Hubbard.mp4",
-     "bytes": 86430447,
-     "seconds": 1590
-    },
-    {
-     "n": 11,
-     "title": "Sherlock Holmes 11 Red Headed League",
-     "file": "Sherlock Holmes 11 Red Headed League.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2011%20Red%20Headed%20League.mp4",
-     "bytes": 93774720,
-     "seconds": 1612
-    },
-    {
-     "n": 12,
-     "title": "Sherlock Holmes 12 Shoeless Engineer",
-     "file": "Sherlock Holmes 12 Shoeless Engineer.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2012%20Shoeless%20Engineer.mp4",
-     "bytes": 82803014,
-     "seconds": 1593
-    },
-    {
-     "n": 13,
-     "title": "Sherlock Holmes 13 Split Ticket",
-     "file": "Sherlock Holmes 13 Split Ticket.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2013%20Split%20Ticket.mp4",
-     "bytes": 88419811,
-     "seconds": 1599
-    },
-    {
-     "n": 14,
-     "title": "Sherlock Holmes 14 French Interpreter",
-     "file": "Sherlock Holmes 14 French Interpreter.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2014%20French%20Interpreter.mp4",
-     "bytes": 90830425,
-     "seconds": 1609
-    },
-    {
-     "n": 15,
-     "title": "Sherlock Holmes 15 Singing Violin",
-     "file": "Sherlock Holmes 15 Singing Violin.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2015%20Singing%20Violin.mp4",
-     "bytes": 77855973,
-     "seconds": 1594
-    },
-    {
-     "n": 16,
-     "title": "Sherlock Holmes 16 The Case Of The Greystone Insription",
-     "file": "Sherlock Holmes 16 The Case Of The Greystone Insription.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2016%20The%20Case%20Of%20The%20Greystone%20Insription.mp4",
-     "bytes": 77131248,
-     "seconds": 1605
-    },
-    {
-     "n": 17,
-     "title": "Sherlock Holmes 17 The Case Of The Laughing Mummy",
-     "file": "Sherlock Holmes 17 The Case Of The Laughing Mummy.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2017%20The%20Case%20Of%20The%20Laughing%20Mummy.mp4",
-     "bytes": 101566199,
-     "seconds": 1606
-    },
-    {
-     "n": 18,
-     "title": "Sherlock Holmes 18 The Case Of The Thistle Killer",
-     "file": "Sherlock Holmes 18 The Case Of The Thistle Killer.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2018%20The%20Case%20Of%20The%20Thistle%20Killer.mp4",
-     "bytes": 84481925,
-     "seconds": 1590
-    },
-    {
-     "n": 19,
-     "title": "Sherlock Holmes 19 The Case Of The Vanished Detective",
-     "file": "Sherlock Holmes 19 The Case Of The Vanished Detective.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2019%20The%20Case%20Of%20The%20Vanished%20Detective.mp4",
-     "bytes": 85434665,
-     "seconds": 1597
-    },
-    {
-     "n": 20,
-     "title": "Sherlock Holmes 20 The Case Of The Careless Suffragette",
-     "file": "Sherlock Holmes 20 The Case Of The Careless Suffragette.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2020%20The%20Case%20Of%20The%20Careless%20Suffragette.mp4",
-     "bytes": 85973825,
-     "seconds": 1602
-    },
-    {
-     "n": 21,
-     "title": "Sherlock Holmes 21 The Case Of The Reluctant Carpenter",
-     "file": "Sherlock Holmes 21 The Case Of The Reluctant Carpenter.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2021%20The%20Case%20Of%20The%20Reluctant%20Carpenter.mp4",
-     "bytes": 91318578,
-     "seconds": 1607
-    },
-    {
-     "n": 22,
-     "title": "Sherlock Holmes 22 The Case Of The Deadly Prophecy",
-     "file": "Sherlock Holmes 22 The Case Of The Deadly Prophecy.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2022%20The%20Case%20Of%20The%20Deadly%20Prophecy.mp4",
-     "bytes": 75660877,
-     "seconds": 1596
-    },
-    {
-     "n": 23,
-     "title": "Sherlock Holmes 23 The Case Of The Deadly Pudding",
-     "file": "Sherlock Holmes 23 The Case Of The Deadly Pudding.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2023%20The%20Case%20Of%20The%20Deadly%20Pudding.mp4",
-     "bytes": 82205680,
-     "seconds": 1598
-    },
-    {
-     "n": 24,
-     "title": "Sherlock Holmes 24 The Case Of The Night Train Riddle",
-     "file": "Sherlock Holmes 24 The Case Of The Night Train Riddle.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2024%20The%20Case%20Of%20The%20Night%20Train%20Riddle.mp4",
-     "bytes": 93951206,
-     "seconds": 1608
-    },
-    {
-     "n": 25,
-     "title": "Sherlock Holmes 25 The Case Of The Violent Suitor",
-     "file": "Sherlock Holmes 25 The Case Of The Violent Suitor.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2025%20The%20Case%20Of%20The%20Violent%20Suitor.mp4",
-     "bytes": 124888817,
-     "seconds": 1619
-    },
-    {
-     "n": 26,
-     "title": "Sherlock Holmes 26 The Case Of The Baker Street Nursemaids",
-     "file": "Sherlock Holmes 26 The Case Of The Baker Street Nursemaids.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2026%20The%20Case%20Of%20The%20Baker%20Street%20Nursemaids.mp4",
-     "bytes": 84300613,
-     "seconds": 1588
-    },
-    {
-     "n": 27,
-     "title": "Sherlock Holmes 27 The Case Of The Perfect Husband",
-     "file": "Sherlock Holmes 27 The Case Of The Perfect Husband.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2027%20The%20Case%20Of%20The%20Perfect%20Husband.mp4",
-     "bytes": 100884611,
-     "seconds": 1594
-    },
-    {
-     "n": 28,
-     "title": "Sherlock Holmes 28 The Case Of The Jolly Hangman",
-     "file": "Sherlock Holmes 28 The Case Of The Jolly Hangman.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2028%20The%20Case%20Of%20The%20Jolly%20Hangman.mp4",
-     "bytes": 80495916,
-     "seconds": 1612
-    },
-    {
-     "n": 29,
-     "title": "Sherlock Holmes 29 The Case Of The Impostor Mystery",
-     "file": "Sherlock Holmes 29 The Case Of The Impostor Mystery.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2029%20The%20Case%20Of%20The%20Impostor%20Mystery.mp4",
-     "bytes": 100787382,
-     "seconds": 1598
-    },
-    {
-     "n": 30,
-     "title": "Sherlock Holmes 30 The Case Of The Eiffel Tower",
-     "file": "Sherlock Holmes 30 The Case Of The Eiffel Tower.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2030%20The%20Case%20Of%20The%20Eiffel%20Tower.mp4",
-     "bytes": 93082553,
-     "seconds": 1591
-    },
-    {
-     "n": 31,
-     "title": "Sherlock Holmes 31 The Case Of The Exhumed Client",
-     "file": "Sherlock Holmes 31 The Case Of The Exhumed Client.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2031%20The%20Case%20Of%20The%20Exhumed%20Client.mp4",
-     "bytes": 73264814,
-     "seconds": 1607
-    },
-    {
-     "n": 32,
-     "title": "Sherlock Holmes 32 The Case Of The Impromptu Performance",
-     "file": "Sherlock Holmes 32 The Case Of The Impromptu Performance.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2032%20The%20Case%20Of%20The%20Impromptu%20Performance.mp4",
-     "bytes": 85124473,
-     "seconds": 1604
-    },
-    {
-     "n": 33,
-     "title": "Sherlock Holmes 33 The Case of the Baker Street Bachelors",
-     "file": "Sherlock Holmes 33 The Case of the Baker Street Bachelors.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2033%20The%20Case%20of%20the%20Baker%20Street%20Bachelors.mp4",
-     "bytes": 80605202,
-     "seconds": 1607
-    },
-    {
-     "n": 34,
-     "title": "Sherlock Holmes 34 The Case of the Royal Murder",
-     "file": "Sherlock Holmes 34 The Case of the Royal Murder.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2034%20The%20Case%20of%20the%20Royal%20Murder.mp4",
-     "bytes": 85135053,
-     "seconds": 1608
-    },
-    {
-     "n": 35,
-     "title": "Sherlock Holmes 35 The Case of the Haunted Gainsborough",
-     "file": "Sherlock Holmes 35 The Case of the Haunted Gainsborough.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2035%20The%20Case%20of%20the%20Haunted%20Gainsborough.mp4",
-     "bytes": 74565263,
-     "seconds": 1600
-    },
-    {
-     "n": 36,
-     "title": "Sherlock Holmes 36 The Case of the Neurotic Detective",
-     "file": "Sherlock Holmes 36 The Case of the Neurotic Detective.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2036%20The%20Case%20of%20the%20Neurotic%20Detective.mp4",
-     "bytes": 85090786,
-     "seconds": 1609
-    },
-    {
-     "n": 37,
-     "title": "Sherlock Holmes 37 The Case of the Unlucky Gambler",
-     "file": "Sherlock Holmes 37 The Case of the Unlucky Gambler.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2037%20The%20Case%20of%20the%20Unlucky%20Gambler.mp4",
-     "bytes": 82437868,
-     "seconds": 1601
-    },
-    {
-     "n": 38,
-     "title": "Sherlock Holmes 38 The Case of the Diamond Tooth",
-     "file": "Sherlock Holmes 38 The Case of the Diamond Tooth.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2038%20The%20Case%20of%20the%20Diamond%20Tooth.mp4",
-     "bytes": 85046945,
-     "seconds": 1531
-    },
-    {
-     "n": 39,
-     "title": "Sherlock Holmes 39 The Case of the Tyrant's Daughter",
-     "file": "Sherlock Holmes 39 The Case of the Tyrant's Daughter.mp4",
-     "url": "https://archive.org/download/SherlockHolmes1954/Sherlock%20Holmes%2039%20The%20Case%20of%20the%20Tyrant%27s%20Daughter.mp4",
-     "bytes": 89247900,
-     "seconds": 1620
-    }
-   ]
-  },
-  {
-   "slug": "superman-cartoons",
-   "title": "Superman cartoons (Fleischer, 1941-42)",
-   "kind": "series",
-   "genre": "Animation / action",
-   "note": "9 restored cartoons",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/Superman_cartoons",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "Superman (1941)",
-     "file": "superman_(1941).mp4",
-     "url": "https://archive.org/download/Superman_cartoons/superman_%281941%29.mp4",
-     "bytes": 114880777,
-     "seconds": 621
-    },
-    {
-     "n": 2,
-     "title": "Superman billion dollar limited",
-     "file": "superman-billion_dollar_limited.mp4",
-     "url": "https://archive.org/download/Superman_cartoons/superman-billion_dollar_limited.mp4",
-     "bytes": 111045312,
-     "seconds": 505
-    },
-    {
-     "n": 3,
-     "title": "Superman electric earthquake",
-     "file": "superman_electric_earthquake.mp4",
-     "url": "https://archive.org/download/Superman_cartoons/superman_electric_earthquake.mp4",
-     "bytes": 73422266,
-     "seconds": 523
-    },
-    {
-     "n": 4,
-     "title": "Superman Mechanical Monsters",
-     "file": "Superman_Mechanical-Monsters.mp4",
-     "url": "https://archive.org/download/Superman_cartoons/Superman_Mechanical-Monsters.mp4",
-     "bytes": 63768018,
-     "seconds": 611
-    },
-    {
-     "n": 5,
-     "title": "The Arctic Giant (1942)",
-     "file": "The_Arctic_Giant_(1942).mp4",
-     "url": "https://archive.org/download/Superman_cartoons/The_Arctic_Giant_%281942%29.mp4",
-     "bytes": 98565170,
-     "seconds": 508
-    },
-    {
-     "n": 6,
-     "title": "The Bulleteers (1942)",
-     "file": "The_Bulleteers_(1942).mp4",
-     "url": "https://archive.org/download/Superman_cartoons/The_Bulleteers_%281942%29.mp4",
-     "bytes": 94913590,
-     "seconds": 475
-    },
-    {
-     "n": 7,
-     "title": "The Magnetic Telescope (1942)",
-     "file": "The_Magnetic_Telescope_(1942).mp4",
-     "url": "https://archive.org/download/Superman_cartoons/The_Magnetic_Telescope_%281942%29.mp4",
-     "bytes": 32319638,
-     "seconds": 460
-    },
-    {
-     "n": 8,
-     "title": "Volcano (1942)",
-     "file": "Volcano_(1942).mp4",
-     "url": "https://archive.org/download/Superman_cartoons/Volcano_%281942%29.mp4",
-     "bytes": 99234807,
-     "seconds": 466
-    }
-   ]
-  },
-  {
-   "slug": "popeye",
-   "title": "Popeye the Sailor cartoons",
-   "kind": "series",
-   "genre": "Animation / boating",
-   "note": "21 public-domain cartoons",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/popeye-pubdomain",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "A Date to Skate",
-     "file": "A_Date_to_Skate.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/A_Date_to_Skate.mp4",
-     "bytes": 114342364,
-     "seconds": 431
-    },
-    {
-     "n": 2,
-     "title": "A Haul in One",
-     "file": "A_Haul_in_One.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/A_Haul_in_One.mp4",
-     "bytes": 95866034,
-     "seconds": 361
-    },
-    {
-     "n": 3,
-     "title": "Aladdin and His Wonderful Lamp",
-     "file": "Aladdin-and-His-Wonderful-Lamp.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Aladdin-and-His-Wonderful-Lamp.mp4",
-     "bytes": 346900276,
-     "seconds": 1306
-    },
-    {
-     "n": 4,
-     "title": "Ancient Fistory",
-     "file": "Ancient-Fistory.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Ancient-Fistory.mp4",
-     "bytes": 111262135,
-     "seconds": 419
-    },
-    {
-     "n": 5,
-     "title": "Assualt and Flattery",
-     "file": "Assualt-and-Flattery.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Assualt-and-Flattery.mp4",
-     "bytes": 102708133,
-     "seconds": 387
-    },
-    {
-     "n": 6,
-     "title": "Bride and Gloom",
-     "file": "Bride-and-Gloom.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Bride-and-Gloom.mp4",
-     "bytes": 98991614,
-     "seconds": 373
-    },
-    {
-     "n": 7,
-     "title": "Customers Wanted",
-     "file": "Customers-Wanted.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Customers-Wanted.mp4",
-     "bytes": 114446127,
-     "seconds": 431
-    },
-    {
-     "n": 8,
-     "title": "Fright to the Finish",
-     "file": "Fright-to-the-Finish.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Fright-to-the-Finish.mp4",
-     "bytes": 100928943,
-     "seconds": 380
-    },
-    {
-     "n": 9,
-     "title": "Gopher Spinach",
-     "file": "Gopher-Spinach.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Gopher-Spinach.mp4",
-     "bytes": 102074260,
-     "seconds": 384
-    },
-    {
-     "n": 10,
-     "title": "Greek Mirthology",
-     "file": "Greek-Mirthology.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Greek-Mirthology.mp4",
-     "bytes": 106845738,
-     "seconds": 402
-    },
-    {
-     "n": 11,
-     "title": "Insect to Injury",
-     "file": "Insect-to-Injury.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Insect-to-Injury.mp4",
-     "bytes": 97612926,
-     "seconds": 368
-    },
-    {
-     "n": 12,
-     "title": "Me Musical Nephews",
-     "file": "Me-Musical-Nephews.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Me-Musical-Nephews.mp4",
-     "bytes": 106496396,
-     "seconds": 401
-    },
-    {
-     "n": 13,
-     "title": "Out to Punch",
-     "file": "Out_to_Punch.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Out_to_Punch.mp4",
-     "bytes": 98020022,
-     "seconds": 369
-    },
-    {
-     "n": 14,
-     "title": "Parlez Vous Woo",
-     "file": "Parlez_Vous_Woo.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Parlez_Vous_Woo.mp4",
-     "bytes": 98873863,
-     "seconds": 372
-    },
-    {
-     "n": 15,
-     "title": "Patriotic Popeye",
-     "file": "Patriotic_Popeye.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Patriotic_Popeye.mp4",
-     "bytes": 96939192,
-     "seconds": 365
-    },
-    {
-     "n": 16,
-     "title": "Popeye Ali Babas Forty Thieves",
-     "file": "Popeye_Ali_Babas_Forty_Thieves.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Popeye_Ali_Babas_Forty_Thieves.mp4",
-     "bytes": 277054670,
-     "seconds": 1043
-    },
-    {
-     "n": 17,
-     "title": "Popeye for President",
-     "file": "Popeye_for_President.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Popeye_for_President.mp4",
-     "bytes": 97995139,
-     "seconds": 369
-    },
-    {
-     "n": 18,
-     "title": "Private Eye Popeye",
-     "file": "Private_Eye_Popeye.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Private_Eye_Popeye.mp4",
-     "bytes": 104332451,
-     "seconds": 393
-    },
-    {
-     "n": 19,
-     "title": "Shuteye Popeye",
-     "file": "Shuteye_Popeye.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Shuteye_Popeye.mp4",
-     "bytes": 101431139,
-     "seconds": 382
-    },
-    {
-     "n": 20,
-     "title": "Spooky Swabs",
-     "file": "Spooky_Swabs.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Spooky_Swabs.mp4",
-     "bytes": 96787362,
-     "seconds": 364
-    },
-    {
-     "n": 21,
-     "title": "Taxi Turvy",
-     "file": "Taxi-Turvy.mp4",
-     "url": "https://archive.org/download/popeye-pubdomain/Taxi-Turvy.mp4",
-     "bytes": 96402142,
-     "seconds": 363
-    }
-   ]
-  },
-  {
-   "slug": "three-stooges",
-   "title": "The Three Stooges shorts",
-   "kind": "series",
-   "genre": "Comedy",
-   "note": "4 classic shorts",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/3stooges",
-   "license": "http://creativecommons.org/licenses/publicdomain/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "A Plumbing We Will Go (1940)",
-     "file": "3stooges_NewApants2.mp4",
-     "url": "https://archive.org/download/3stooges/3stooges_NewApants2.mp4",
-     "bytes": 105468993,
-     "seconds": 1014
-    },
-    {
-     "n": 2,
-     "title": "Disorder in the Court (1936)",
-     "file": "3stooges_NewDisorder2.mp4",
-     "url": "https://archive.org/download/3stooges/3stooges_NewDisorder2.mp4",
-     "bytes": 103228891,
-     "seconds": 994
-    },
-    {
-     "n": 3,
-     "title": "Brideless Groom (1947)",
-     "file": "3stooges_NewGroom.mp4",
-     "url": "https://archive.org/download/3stooges/3stooges_NewGroom.mp4",
-     "bytes": 103355791,
-     "seconds": 997
-    },
-    {
-     "n": 4,
-     "title": "Malice in the Palace (1949)",
-     "file": "3stooges_NewMalice1.mp4",
-     "url": "https://archive.org/download/3stooges/3stooges_NewMalice1.mp4",
-     "bytes": 97528897,
-     "seconds": 939
-    }
-   ]
-  },
-  {
-   "slug": "roy-rogers-movies",
-   "title": "Roy Rogers movies collection",
-   "kind": "movie collection",
-   "genre": "Western",
-   "note": "45 public-domain Roy Rogers western features",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/royrogerscollection",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "episodes": [
-    {
-     "n": 1,
-     "title": "Apache Rose (1947)",
-     "file": "ApacheRose(1947).mp4",
-     "url": "https://archive.org/download/royrogerscollection/ApacheRose%281947%29.mp4",
-     "bytes": 216612801,
-     "seconds": 3363
-    },
-    {
-     "n": 2,
-     "title": "Bad Man of Deadwood (1941)",
-     "file": "BadManofDeadwood(1941).mp4",
-     "url": "https://archive.org/download/royrogerscollection/BadManofDeadwood%281941%29.mp4",
-     "bytes": 264274256,
-     "seconds": 3191
-    },
-    {
-     "n": 3,
-     "title": "Bells of Rosarita (1945)",
-     "file": "BellsofRosarita(1945).mp4",
-     "url": "https://archive.org/download/royrogerscollection/BellsofRosarita%281945%29.mp4",
-     "bytes": 221241506,
-     "seconds": 4077
-    },
-    {
-     "n": 4,
-     "title": "Colorado (1940)",
-     "file": "Colorado(1940).mp4",
-     "url": "https://archive.org/download/royrogerscollection/Colorado%281940%29.mp4",
-     "bytes": 203449724,
-     "seconds": 3195
-    },
-    {
-     "n": 5,
-     "title": "Cowboy and the Senorita (1944)",
-     "file": "CowboyandtheSenorita(1944).mp4",
-     "url": "https://archive.org/download/royrogerscollection/CowboyandtheSenorita%281944%29.mp4",
-     "bytes": 189454187,
-     "seconds": 3087
-    },
-    {
-     "n": 6,
-     "title": "Days of Jesse James (1939)",
-     "file": "DaysofJesseJames(1939).mp4",
-     "url": "https://archive.org/download/royrogerscollection/DaysofJesseJames%281939%29.mp4",
-     "bytes": 204234173,
-     "seconds": 3184
-    },
-    {
-     "n": 7,
-     "title": "Eyes of Texas (1948)",
-     "file": "EyesOfTexas(1948).mp4",
-     "url": "https://archive.org/download/royrogerscollection/EyesOfTexas%281948%29.mp4",
-     "bytes": 219047464,
-     "seconds": 4208
-    },
-    {
-     "n": 8,
-     "title": "Frontier Pony Express (1939)",
-     "file": "FrontierPonyExpress(1939).mp4",
-     "url": "https://archive.org/download/royrogerscollection/FrontierPonyExpress%281939%29.mp4",
-     "bytes": 209288505,
-     "seconds": 3184
-    },
-    {
-     "n": 9,
-     "title": "Hands Across the Border (1944)",
-     "file": "HandsAcrosstheBorder1944.mp4",
-     "url": "https://archive.org/download/royrogerscollection/HandsAcrosstheBorder1944.mp4",
-     "bytes": 343736978,
-     "seconds": 4195
-    },
-    {
-     "n": 10,
-     "title": "Heart of the Rockies (1951)",
-     "file": "HeartoftheRockies1951.mp4",
-     "url": "https://archive.org/download/royrogerscollection/HeartoftheRockies1951.mp4",
-     "bytes": 324440605,
-     "seconds": 3992
-    },
-    {
-     "n": 11,
-     "title": "Heart of the Golden West (1942)",
-     "file": "Heartofthegoldenwest1942.mp4",
-     "url": "https://archive.org/download/royrogerscollection/Heartofthegoldenwest1942.mp4",
-     "bytes": 231730603,
-     "seconds": 3187
-    },
-    {
-     "n": 12,
-     "title": "Heldorado (1946)",
-     "file": "Heldorado1946.mp4",
-     "url": "https://archive.org/download/royrogerscollection/Heldorado1946.mp4",
-     "bytes": 254499747,
-     "seconds": 4185
-    },
-    {
-     "n": 13,
-     "title": "Home in Oklahoma (1946)",
-     "file": "HomeinOklahoma1946.mp4",
-     "url": "https://archive.org/download/royrogerscollection/HomeinOklahoma1946.mp4",
-     "bytes": 291546174,
-     "seconds": 4324
-    },
-    {
-     "n": 14,
-     "title": "Idaho (1943)",
-     "file": "Idaho1943.mp4",
-     "url": "https://archive.org/download/royrogerscollection/Idaho1943.mp4",
-     "bytes": 189347984,
-     "seconds": 3161
-    },
-    {
-     "n": 15,
-     "title": "In Old Caliente (1939)",
-     "file": "InOldCaliente1939.mp4",
-     "url": "https://archive.org/download/royrogerscollection/InOldCaliente1939.mp4",
-     "bytes": 194331834,
-     "seconds": 3196
-    },
-    {
-     "n": 16,
-     "title": "In Old Cheyenne (1941)",
-     "file": "InOldCheyenne1941.mp4",
-     "url": "https://archive.org/download/royrogerscollection/InOldCheyenne1941.mp4",
-     "bytes": 233650287,
-     "seconds": 3188
-    },
-    {
-     "n": 17,
-     "title": "Jesse James at Bay (1941)",
-     "file": "JesseJamesatBay1941.mp4",
-     "url": "https://archive.org/download/royrogerscollection/JesseJamesatBay1941.mp4",
-     "bytes": 254956422,
-     "seconds": 3172
-    },
-    {
-     "n": 18,
-     "title": "Lights of Old Santa Fe (1944)",
-     "file": "LightsOfOldSantaFe1944.mp4",
-     "url": "https://archive.org/download/royrogerscollection/LightsOfOldSantaFe1944.mp4",
-     "bytes": 230454305,
-     "seconds": 3339
-    },
-    {
-     "n": 19,
-     "title": "Nevada City (1941)",
-     "file": "NevadaCity1941.mp4",
-     "url": "https://archive.org/download/royrogerscollection/NevadaCity1941.mp4",
-     "bytes": 246710533,
-     "seconds": 3204
-    },
-    {
-     "n": 20,
-     "title": "Night Time in Nevada (1948)",
-     "file": "NightTimeinNevada1948.mp4",
-     "url": "https://archive.org/download/royrogerscollection/NightTimeinNevada1948.mp4",
-     "bytes": 236419660,
-     "seconds": 3401
-    },
-    {
-     "n": 21,
-     "title": "On the Old Spanish Trail (1947)",
-     "file": "OntheOldSpanishTrail1947.mp4",
-     "url": "https://archive.org/download/royrogerscollection/OntheOldSpanishTrail1947.mp4",
-     "bytes": 358189032,
-     "seconds": 4492
-    },
-    {
-     "n": 22,
-     "title": "Red River Valley (1941)",
-     "file": "Red-River-Valley-1941.mp4",
-     "url": "https://archive.org/download/royrogerscollection/Red-River-Valley-1941.mp4",
-     "bytes": 205151001,
-     "seconds": 3183
-    },
-    {
-     "n": 23,
-     "title": "Ridin' Down the Canyon",
-     "file": "RidinDowntheCanyon.mp4",
-     "url": "https://archive.org/download/royrogerscollection/RidinDowntheCanyon.mp4",
-     "bytes": 253543513,
-     "seconds": 3186
-    },
-    {
-     "n": 24,
-     "title": "Rough Riders Roundup (1939)",
-     "file": "RoughRidersRound-up1939.mp4",
-     "url": "https://archive.org/download/royrogerscollection/RoughRidersRound-up1939.mp4",
-     "bytes": 169139152,
-     "seconds": 3187
-    },
-    {
-     "n": 25,
-     "title": "Sheriff of Tombstone (1941)",
-     "file": "SheriffofTombstone1941.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SheriffofTombstone1941.mp4",
-     "bytes": 209882571,
-     "seconds": 3188
-    },
-    {
-     "n": 26,
-     "title": "Shine on Harvest Moon (1938)",
-     "file": "ShineonHarvestMoon1938.mp4",
-     "url": "https://archive.org/download/royrogerscollection/ShineonHarvestMoon1938.mp4",
-     "bytes": 216809269,
-     "seconds": 3175
-    },
-    {
-     "n": 27,
-     "title": "Silver Spurs (1943)",
-     "file": "SilverSpurs1943.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SilverSpurs1943.mp4",
-     "bytes": 216163450,
-     "seconds": 3185
-    },
-    {
-     "n": 28,
-     "title": "Song of Nevada (1944)",
-     "file": "SongOfNevada1944.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SongOfNevada1944.mp4",
-     "bytes": 194271138,
-     "seconds": 3161
-    },
-    {
-     "n": 29,
-     "title": "Song of Arizona (1946)",
-     "file": "SongofArizona1946.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SongofArizona1946.mp4",
-     "bytes": 265056294,
-     "seconds": 4087
-    },
-    {
-     "n": 30,
-     "title": "Song of Texas (1943)",
-     "file": "SongofTexas1943.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SongofTexas1943.mp4",
-     "bytes": 193282149,
-     "seconds": 3189
-    },
-    {
-     "n": 31,
-     "title": "South of Santa Fe (1942)",
-     "file": "SouthofSantaFe1942.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SouthofSantaFe1942.mp4",
-     "bytes": 214041852,
-     "seconds": 3178
-    },
-    {
-     "n": 32,
-     "title": "Springtime in the Sierras (1947)",
-     "file": "SpringtimeInTheSierras1947.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SpringtimeInTheSierras1947.mp4",
-     "bytes": 176075528,
-     "seconds": 3205
-    },
-    {
-     "n": 33,
-     "title": "Sunset Serenade (1942)",
-     "file": "SunsetSerenade1942.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SunsetSerenade1942.mp4",
-     "bytes": 268247899,
-     "seconds": 3462
-    },
-    {
-     "n": 34,
-     "title": "Sunset on the Desert (1942)",
-     "file": "SunsetontheDesert1942.mp4",
-     "url": "https://archive.org/download/royrogerscollection/SunsetontheDesert1942.mp4",
-     "bytes": 205841442,
-     "seconds": 3176
-    },
-    {
-     "n": 35,
-     "title": "The Arizona Kid (1939)",
-     "file": "TheArizonaKid1939.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheArizonaKid1939.mp4",
-     "bytes": 213749326,
-     "seconds": 3413
-    },
-    {
-     "n": 36,
-     "title": "The Carson City Kid (1940)",
-     "file": "TheCarsonCityKid1940.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheCarsonCityKid1940.mp4",
-     "bytes": 160381837,
-     "seconds": 3209
-    },
-    {
-     "n": 37,
-     "title": "The Far Frontier (1948)",
-     "file": "TheFarFrontier1948.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheFarFrontier1948.mp4",
-     "bytes": 313116578,
-     "seconds": 4003
-    },
-    {
-     "n": 38,
-     "title": "The Gay Ranchero (1948)",
-     "file": "TheGayRanchero1948.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheGayRanchero1948.mp4",
-     "bytes": 300228998,
-     "seconds": 4291
-    },
-    {
-     "n": 39,
-     "title": "The Man from Cheyenne (1942)",
-     "file": "TheManfromCheyenne1942.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheManfromCheyenne1942.mp4",
-     "bytes": 239118697,
-     "seconds": 3177
-    },
-    {
-     "n": 40,
-     "title": "The Ranger and Lady (1940)",
-     "file": "TheRangerAndLady1940.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheRangerAndLady1940.mp4",
-     "bytes": 183001847,
-     "seconds": 3183
-    },
-    {
-     "n": 41,
-     "title": "The Yellow Rose of Texas (1944)",
-     "file": "TheYellowRoseofTexas1944.mp4",
-     "url": "https://archive.org/download/royrogerscollection/TheYellowRoseofTexas1944.mp4",
-     "bytes": 264256292,
-     "seconds": 3260
-    },
-    {
-     "n": 42,
-     "title": "Under California Stars (1948)",
-     "file": "UnderCaliforniaStars1948.mp4",
-     "url": "https://archive.org/download/royrogerscollection/UnderCaliforniaStars1948.mp4",
-     "bytes": 319938967,
-     "seconds": 4340
-    },
-    {
-     "n": 43,
-     "title": "Wall Street Cowboy (1939)",
-     "file": "WallStreetCowboy1939.mp4",
-     "url": "https://archive.org/download/royrogerscollection/WallStreetCowboy1939.mp4",
-     "bytes": 246123049,
-     "seconds": 3171
-    },
-    {
-     "n": 44,
-     "title": "Young Bill Hickok (1940)",
-     "file": "YoungBillHickok1940.mp4",
-     "url": "https://archive.org/download/royrogerscollection/YoungBillHickok1940.mp4",
-     "bytes": 190996423,
-     "seconds": 3195
-    },
-    {
-     "n": 45,
-     "title": "Young Buffalo Bill (1940)",
-     "file": "YoungBuffaloBill1940.mp4",
-     "url": "https://archive.org/download/royrogerscollection/YoungBuffaloBill1940.mp4",
-     "bytes": 242773051,
-     "seconds": 3180
-    }
-   ]
-  }
- ],
+ "player": "Tesla v2 video player relay (desktop-582vb5k:10000)",
+ "howToPlay": "Copy a link and paste it into the player's \"Direct video URL\" box. Every link here was tested through the relay on Dec 16, 2026 (session opened, MP3 audio 200, JPEG frames received).",
+ "series": [],
  "movies": [
+  {
+   "slug": "the-illusionist",
+   "title": "The Illusionist (2006)",
+   "kind": "movie",
+   "genre": "Mystery",
+   "year": 2006,
+   "imdb": 7.5,
+   "source": "YouTube - official FilmRise channel",
+   "channel": "FilmRise",
+   "youtubeId": "TWMrLsmoPM8",
+   "url": "https://www.youtube.com/watch?v=TWMrLsmoPM8",
+   "poster": "https://i.ytimg.com/vi/TWMrLsmoPM8/hqdefault.jpg",
+   "seconds": 6549
+  },
+  {
+   "slug": "side-effects",
+   "title": "Side Effects (2013)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 2013,
+   "imdb": 7.0,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "NRhUyXDg6Bs",
+   "url": "https://www.youtube.com/watch?v=NRhUyXDg6Bs",
+   "poster": "https://i.ytimg.com/vi/NRhUyXDg6Bs/hqdefault.jpg",
+   "seconds": 6363
+  },
+  {
+   "slug": "mud",
+   "title": "Mud (2012)",
+   "kind": "movie",
+   "genre": "Drama",
+   "year": 2012,
+   "imdb": 7.3,
+   "source": "YouTube - official Lionsgate Movies channel",
+   "channel": "Lionsgate Movies",
+   "youtubeId": "spDO2I3FDag",
+   "url": "https://www.youtube.com/watch?v=spDO2I3FDag",
+   "poster": "https://i.ytimg.com/vi/spDO2I3FDag/hqdefault.jpg",
+   "seconds": 7840
+  },
+  {
+   "slug": "payback",
+   "title": "Payback (1999)",
+   "kind": "movie",
+   "genre": "Crime thriller",
+   "year": 1999,
+   "imdb": 7.0,
+   "source": "YouTube - official Samuel Goldwyn Films channel",
+   "channel": "Samuel Goldwyn Films",
+   "youtubeId": "cF_bC9o4AAg",
+   "url": "https://www.youtube.com/watch?v=cF_bC9o4AAg",
+   "poster": "https://i.ytimg.com/vi/cF_bC9o4AAg/hqdefault.jpg",
+   "seconds": 5407
+  },
+  {
+   "slug": "the-pledge",
+   "title": "The Pledge (2001)",
+   "kind": "movie",
+   "genre": "Crime drama",
+   "year": 2001,
+   "imdb": 6.7,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "tAvgeN3-vIE",
+   "url": "https://www.youtube.com/watch?v=tAvgeN3-vIE",
+   "poster": "https://i.ytimg.com/vi/tAvgeN3-vIE/hqdefault.jpg",
+   "seconds": 7431
+  },
+  {
+   "slug": "brotherhood-of-the-wolf",
+   "title": "Brotherhood of the Wolf (2001)",
+   "kind": "movie",
+   "genre": "Action adventure",
+   "year": 2001,
+   "imdb": 7.0,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "61-ogOqkVKs",
+   "url": "https://www.youtube.com/watch?v=61-ogOqkVKs",
+   "poster": "https://i.ytimg.com/vi/61-ogOqkVKs/hqdefault.jpg",
+   "seconds": 9039
+  },
+  {
+   "slug": "paris-je-t-aime",
+   "title": "Paris, Je T'aime (2006)",
+   "kind": "movie",
+   "genre": "Romance anthology",
+   "year": 2006,
+   "imdb": 7.2,
+   "source": "YouTube - official FilmRise channel",
+   "channel": "FilmRise",
+   "youtubeId": "1-DjcP0FaNk",
+   "url": "https://www.youtube.com/watch?v=1-DjcP0FaNk",
+   "poster": "https://i.ytimg.com/vi/1-DjcP0FaNk/hqdefault.jpg",
+   "seconds": 7248
+  },
+  {
+   "slug": "before-we-go",
+   "title": "Before We Go (2014)",
+   "kind": "movie",
+   "genre": "Romance drama",
+   "year": 2014,
+   "imdb": 6.8,
+   "source": "YouTube - official Lionsgate Movies channel",
+   "channel": "Lionsgate Movies",
+   "youtubeId": "QMa2NtpsxG8",
+   "url": "https://www.youtube.com/watch?v=QMa2NtpsxG8",
+   "poster": "https://i.ytimg.com/vi/QMa2NtpsxG8/hqdefault.jpg",
+   "seconds": 5723
+  },
+  {
+   "slug": "aguirre-the-wrath-of-god",
+   "title": "Aguirre, the Wrath of God (1972)",
+   "kind": "movie",
+   "genre": "Adventure drama",
+   "year": 1972,
+   "imdb": 7.7,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "QOnu6Qw7Zjc",
+   "url": "https://www.youtube.com/watch?v=QOnu6Qw7Zjc",
+   "poster": "https://i.ytimg.com/vi/QOnu6Qw7Zjc/hqdefault.jpg",
+   "seconds": 5622
+  },
+  {
+   "slug": "the-39-steps",
+   "title": "The 39 Steps (1935)",
+   "kind": "movie",
+   "genre": "Spy thriller",
+   "year": 1935,
+   "imdb": 7.6,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "A-87HNuGmWM",
+   "url": "https://www.youtube.com/watch?v=A-87HNuGmWM",
+   "poster": "https://i.ytimg.com/vi/A-87HNuGmWM/hqdefault.jpg",
+   "seconds": 5187
+  },
+  {
+   "slug": "stonehearst-asylum",
+   "title": "Stonehearst Asylum (2014)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 2014,
+   "imdb": 6.8,
+   "source": "YouTube - official FilmRise channel",
+   "channel": "FilmRise",
+   "youtubeId": "gGUr7m3WVF0",
+   "url": "https://www.youtube.com/watch?v=gGUr7m3WVF0",
+   "poster": "https://i.ytimg.com/vi/gGUr7m3WVF0/hqdefault.jpg",
+   "seconds": 6774
+  },
+  {
+   "slug": "the-lady-vanishes",
+   "title": "The Lady Vanishes (1938)",
+   "kind": "movie",
+   "genre": "Mystery thriller",
+   "year": 1938,
+   "imdb": 7.7,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "npGKFh7JZh0",
+   "url": "https://www.youtube.com/watch?v=npGKFh7JZh0",
+   "poster": "https://i.ytimg.com/vi/npGKFh7JZh0/hqdefault.jpg",
+   "seconds": 5517
+  },
+  {
+   "slug": "dead-ringers",
+   "title": "Dead Ringers (1988)",
+   "kind": "movie",
+   "genre": "Psychological drama",
+   "year": 1988,
+   "imdb": 7.2,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "d4RwZsZ5rlo",
+   "url": "https://www.youtube.com/watch?v=d4RwZsZ5rlo",
+   "poster": "https://i.ytimg.com/vi/d4RwZsZ5rlo/hqdefault.jpg",
+   "seconds": 6768
+  },
+  {
+   "slug": "black-christmas",
+   "title": "Black Christmas (1974)",
+   "kind": "movie",
+   "genre": "Horror",
+   "year": 1974,
+   "imdb": 7.1,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "Cl3kx0eHYvs",
+   "url": "https://www.youtube.com/watch?v=Cl3kx0eHYvs",
+   "poster": "https://i.ytimg.com/vi/Cl3kx0eHYvs/hqdefault.jpg",
+   "seconds": 5871
+  },
+  {
+   "slug": "sophie-s-choice",
+   "title": "Sophie's Choice (1982)",
+   "kind": "movie",
+   "genre": "Drama",
+   "year": 1982,
+   "imdb": 7.5,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "9oxEmIk0ZUw",
+   "url": "https://www.youtube.com/watch?v=9oxEmIk0ZUw",
+   "poster": "https://i.ytimg.com/vi/9oxEmIk0ZUw/hqdefault.jpg",
+   "seconds": 9054
+  },
+  {
+   "slug": "american-animals",
+   "title": "American Animals (2018)",
+   "kind": "movie",
+   "genre": "True crime",
+   "year": 2018,
+   "imdb": 7.0,
+   "source": "YouTube - official FilmRise channel",
+   "channel": "FilmRise",
+   "youtubeId": "DQGZaawhLxc",
+   "url": "https://www.youtube.com/watch?v=DQGZaawhLxc",
+   "poster": "https://i.ytimg.com/vi/DQGZaawhLxc/hqdefault.jpg",
+   "seconds": 7027
+  },
+  {
+   "slug": "fair-game",
+   "title": "Fair Game (2010)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 2010,
+   "imdb": 6.8,
+   "source": "YouTube - official Lionsgate Movies channel",
+   "channel": "Lionsgate Movies",
+   "youtubeId": "PQCeYf0ZcrI",
+   "url": "https://www.youtube.com/watch?v=PQCeYf0ZcrI",
+   "poster": "https://i.ytimg.com/vi/PQCeYf0ZcrI/hqdefault.jpg",
+   "seconds": 6461
+  },
+  {
+   "slug": "zulu",
+   "title": "Zulu (1964)",
+   "kind": "movie",
+   "genre": "War",
+   "year": 1964,
+   "imdb": 7.7,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "YWZKEkl5Wxg",
+   "url": "https://www.youtube.com/watch?v=YWZKEkl5Wxg",
+   "poster": "https://i.ytimg.com/vi/YWZKEkl5Wxg/hqdefault.jpg",
+   "seconds": 8318
+  },
+  {
+   "slug": "chopper",
+   "title": "Chopper (2000)",
+   "kind": "movie",
+   "genre": "Crime drama",
+   "year": 2000,
+   "imdb": 7.1,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "DGN5RYZPfkI",
+   "url": "https://www.youtube.com/watch?v=DGN5RYZPfkI",
+   "poster": "https://i.ytimg.com/vi/DGN5RYZPfkI/hqdefault.jpg",
+   "seconds": 5628
+  },
+  {
+   "slug": "brief-encounter",
+   "title": "Brief Encounter (1945)",
+   "kind": "movie",
+   "genre": "Romance drama",
+   "year": 1945,
+   "imdb": 8.0,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "tBVQz9aZafg",
+   "url": "https://www.youtube.com/watch?v=tBVQz9aZafg",
+   "poster": "https://i.ytimg.com/vi/tBVQz9aZafg/hqdefault.jpg",
+   "seconds": 4975
+  },
+  {
+   "slug": "the-red-shoes",
+   "title": "The Red Shoes (1948)",
+   "kind": "movie",
+   "genre": "Drama musical",
+   "year": 1948,
+   "imdb": 8.1,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "FXzGcnhmc-0",
+   "url": "https://www.youtube.com/watch?v=FXzGcnhmc-0",
+   "poster": "https://i.ytimg.com/vi/FXzGcnhmc-0/hqdefault.jpg",
+   "seconds": 7775
+  },
+  {
+   "slug": "the-exorcist-iii",
+   "title": "The Exorcist III (1990)",
+   "kind": "movie",
+   "genre": "Horror",
+   "year": 1990,
+   "imdb": 6.6,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "g4TLyCppnO8",
+   "url": "https://www.youtube.com/watch?v=g4TLyCppnO8",
+   "poster": "https://i.ytimg.com/vi/g4TLyCppnO8/hqdefault.jpg",
+   "seconds": 6593
+  },
+  {
+   "slug": "99-homes",
+   "title": "99 Homes (2014)",
+   "kind": "movie",
+   "genre": "Drama",
+   "year": 2014,
+   "imdb": 7.1,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "LFFhrBScjBw",
+   "url": "https://www.youtube.com/watch?v=LFFhrBScjBw",
+   "poster": "https://i.ytimg.com/vi/LFFhrBScjBw/hqdefault.jpg",
+   "seconds": 6736
+  },
+  {
+   "slug": "on-golden-pond",
+   "title": "On Golden Pond (1981)",
+   "kind": "movie",
+   "genre": "Drama",
+   "year": 1981,
+   "imdb": 7.6,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "CiZdY8Tk3zI",
+   "url": "https://www.youtube.com/watch?v=CiZdY8Tk3zI",
+   "poster": "https://i.ytimg.com/vi/CiZdY8Tk3zI/hqdefault.jpg",
+   "seconds": 6562
+  },
+  {
+   "slug": "the-whistleblower",
+   "title": "The Whistleblower (2010)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 2010,
+   "imdb": 7.1,
+   "source": "YouTube - official Samuel Goldwyn Films channel",
+   "channel": "Samuel Goldwyn Films",
+   "youtubeId": "2m_WA1EN-pQ",
+   "url": "https://www.youtube.com/watch?v=2m_WA1EN-pQ",
+   "poster": "https://i.ytimg.com/vi/2m_WA1EN-pQ/hqdefault.jpg",
+   "seconds": 6714
+  },
+  {
+   "slug": "black-narcissus",
+   "title": "Black Narcissus (1947)",
+   "kind": "movie",
+   "genre": "Drama",
+   "year": 1947,
+   "imdb": 7.7,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "vK6WT6r_Tzo",
+   "url": "https://www.youtube.com/watch?v=vK6WT6r_Tzo",
+   "poster": "https://i.ytimg.com/vi/vK6WT6r_Tzo/hqdefault.jpg",
+   "seconds": 5801
+  },
+  {
+   "slug": "arlington-road",
+   "title": "Arlington Road (1999)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 1999,
+   "imdb": 7.2,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "t5scK15qYOs",
+   "url": "https://www.youtube.com/watch?v=t5scK15qYOs",
+   "poster": "https://i.ytimg.com/vi/t5scK15qYOs/hqdefault.jpg",
+   "seconds": 7072
+  },
+  {
+   "slug": "the-last-seduction",
+   "title": "The Last Seduction (1994)",
+   "kind": "movie",
+   "genre": "Neo-noir thriller",
+   "year": 1994,
+   "imdb": 7.0,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "HLbq2SA_XHU",
+   "url": "https://www.youtube.com/watch?v=HLbq2SA_XHU",
+   "poster": "https://i.ytimg.com/vi/HLbq2SA_XHU/hqdefault.jpg",
+   "seconds": 6602
+  },
+  {
+   "slug": "half-nelson",
+   "title": "Half Nelson (2006)",
+   "kind": "movie",
+   "genre": "Drama",
+   "year": 2006,
+   "imdb": 7.1,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "JuRFFLf_JPA",
+   "url": "https://www.youtube.com/watch?v=JuRFFLf_JPA",
+   "poster": "https://i.ytimg.com/vi/JuRFFLf_JPA/hqdefault.jpg",
+   "seconds": 6401
+  },
+  {
+   "slug": "stuck-in-love",
+   "title": "Stuck in Love (2012)",
+   "kind": "movie",
+   "genre": "Comedy drama",
+   "year": 2012,
+   "imdb": 7.2,
+   "source": "YouTube - official FilmRise channel",
+   "channel": "FilmRise",
+   "youtubeId": "H9Yjuul5GIU",
+   "url": "https://www.youtube.com/watch?v=H9Yjuul5GIU",
+   "poster": "https://i.ytimg.com/vi/H9Yjuul5GIU/hqdefault.jpg",
+   "seconds": 5825
+  },
+  {
+   "slug": "charade",
+   "title": "Charade (1963)",
+   "kind": "movie",
+   "genre": "Mystery comedy",
+   "year": 1963,
+   "imdb": 7.8,
+   "source": "YouTube - official FilmRise channel",
+   "channel": "FilmRise",
+   "youtubeId": "6ROvPFaUl80",
+   "url": "https://www.youtube.com/watch?v=6ROvPFaUl80",
+   "poster": "https://i.ytimg.com/vi/6ROvPFaUl80/hqdefault.jpg",
+   "seconds": 6809
+  },
+  {
+   "slug": "the-infiltrator",
+   "title": "The Infiltrator (2016)",
+   "kind": "movie",
+   "genre": "Crime drama",
+   "year": 2016,
+   "imdb": 7.0,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "7kZrcPJtkvk",
+   "url": "https://www.youtube.com/watch?v=7kZrcPJtkvk",
+   "poster": "https://i.ytimg.com/vi/7kZrcPJtkvk/hqdefault.jpg",
+   "seconds": 7631
+  },
+  {
+   "slug": "day-of-the-dead",
+   "title": "Day of the Dead (1985)",
+   "kind": "movie",
+   "genre": "Horror",
+   "year": 1985,
+   "imdb": 7.1,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "bnb3Tshsl0w",
+   "url": "https://www.youtube.com/watch?v=bnb3Tshsl0w",
+   "poster": "https://i.ytimg.com/vi/bnb3Tshsl0w/hqdefault.jpg",
+   "seconds": 5991
+  },
+  {
+   "slug": "the-next-three-days",
+   "title": "The Next Three Days (2010)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 2010,
+   "imdb": 7.3,
+   "source": "YouTube - official Lionsgate Movies channel",
+   "channel": "Lionsgate Movies",
+   "youtubeId": "AuI5pCLmsso",
+   "url": "https://www.youtube.com/watch?v=AuI5pCLmsso",
+   "poster": "https://i.ytimg.com/vi/AuI5pCLmsso/hqdefault.jpg",
+   "seconds": 7987
+  },
+  {
+   "slug": "the-imposter",
+   "title": "The Imposter (2012)",
+   "kind": "movie",
+   "genre": "Documentary",
+   "year": 2012,
+   "imdb": 7.4,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "EfGyW2lEsLU",
+   "url": "https://www.youtube.com/watch?v=EfGyW2lEsLU",
+   "poster": "https://i.ytimg.com/vi/EfGyW2lEsLU/hqdefault.jpg",
+   "seconds": 5924
+  },
+  {
+   "slug": "fitzcarraldo",
+   "title": "Fitzcarraldo (1982)",
+   "kind": "movie",
+   "genre": "Adventure drama",
+   "year": 1982,
+   "imdb": 7.9,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "niuhgDRZa3M",
+   "url": "https://www.youtube.com/watch?v=niuhgDRZa3M",
+   "poster": "https://i.ytimg.com/vi/niuhgDRZa3M/hqdefault.jpg",
+   "seconds": 9435
+  },
+  {
+   "slug": "the-boys-from-brazil",
+   "title": "The Boys from Brazil (1978)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 1978,
+   "imdb": 7.0,
+   "source": "YouTube - official Shout! Studios channel",
+   "channel": "Shout! Studios",
+   "youtubeId": "3UKWdOEEFMs",
+   "url": "https://www.youtube.com/watch?v=3UKWdOEEFMs",
+   "poster": "https://i.ytimg.com/vi/3UKWdOEEFMs/hqdefault.jpg",
+   "seconds": 7496
+  },
   {
    "slug": "his-girl-friday",
    "title": "His Girl Friday (1940)",
@@ -2931,9 +532,13 @@
    "archiveItem": "https://archive.org/details/his_girl_friday",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "his_girl_friday.mp4",
-   "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+   "url": "http://archive.org/download/his_girl_friday/his_girl_friday.mp4",
    "bytes": 575274912,
-   "seconds": 5505
+   "seconds": 5505,
+   "imdb": 7.8,
+   "year": 1940,
+   "poster": "https://archive.org/services/img/his_girl_friday",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "night-of-the-living-dead",
@@ -2944,9 +549,13 @@
    "archiveItem": "https://archive.org/details/Night.Of.The.Living.Dead_1080p",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "NightOfTheLivingDead_720p.mp4",
-   "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_720p.mp4",
+   "url": "http://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_720p.mp4",
    "bytes": 597796730,
-   "seconds": 5753
+   "seconds": 5753,
+   "imdb": 7.8,
+   "year": 1968,
+   "poster": "https://archive.org/services/img/Night.Of.The.Living.Dead_1080p",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "house-on-haunted-hill",
@@ -2957,9 +566,13 @@
    "archiveItem": "https://archive.org/details/house_on_haunted_hill_ipod",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "house_on_haunted_hill.mp4",
-   "url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4",
+   "url": "http://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4",
    "bytes": 843645455,
-   "seconds": 4483
+   "seconds": 4483,
+   "imdb": 6.7,
+   "year": 1959,
+   "poster": "https://archive.org/services/img/house_on_haunted_hill_ipod",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "carnival-of-souls",
@@ -2970,48 +583,13 @@
    "archiveItem": "https://archive.org/details/CarnivalofSouls",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "CarnivalOfSouls.mp4",
-   "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+   "url": "http://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
    "bytes": 518506661,
-   "seconds": 4980
-  },
-  {
-   "slug": "plan-9",
-   "title": "Plan 9 from Outer Space (1959)",
-   "kind": "movie",
-   "genre": "Sci-fi comedy",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/plan-9-from-outer-space",
-   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
-   "file": "plan-9-from-outer-space.mp4",
-   "url": "https://archive.org/download/plan-9-from-outer-space/plan-9-from-outer-space.mp4",
-   "bytes": 454359304,
-   "seconds": 4700
-  },
-  {
-   "slug": "teenagers-from-outer-space",
-   "title": "Teenagers from Outer Space (1959)",
-   "kind": "movie",
-   "genre": "Sci-fi",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/teenagers_from_outerspace",
-   "license": "http://creativecommons.org/licenses/publicdomain/",
-   "file": "Teenagers_from_Outer_Space.mp4",
-   "url": "https://archive.org/download/teenagers_from_outerspace/Teenagers_from_Outer_Space.mp4",
-   "bytes": 1046447923,
-   "seconds": 5129
-  },
-  {
-   "slug": "rocky-jones",
-   "title": "Rocky Jones, Space Ranger: Crash of the Moons (1954)",
-   "kind": "movie",
-   "genre": "Sci-fi",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/CrashoftheMoons",
-   "license": "http://creativecommons.org/licenses/publicdomain/",
-   "file": "CrashoftheMoons.mp4",
-   "url": "https://archive.org/download/CrashoftheMoons/CrashoftheMoons.mp4",
-   "bytes": 449830979,
-   "seconds": 4322
+   "seconds": 4980,
+   "imdb": 7.0,
+   "year": 1962,
+   "poster": "https://archive.org/services/img/CarnivalofSouls",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "the-stranger",
@@ -3022,9 +600,13 @@
    "archiveItem": "https://archive.org/details/TheStranger_0",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "The_Stranger.mp4",
-   "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp4",
+   "url": "http://archive.org/download/TheStranger_0/The_Stranger.mp4",
    "bytes": 570456474,
-   "seconds": 5473
+   "seconds": 5473,
+   "imdb": 7.3,
+   "year": 1946,
+   "poster": "https://archive.org/services/img/TheStranger_0",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "meet-john-doe",
@@ -3035,9 +617,13 @@
    "archiveItem": "https://archive.org/details/meet_john_doe",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "meet_john_doe.mp4",
-   "url": "https://archive.org/download/meet_john_doe/meet_john_doe.mp4",
+   "url": "http://archive.org/download/meet_john_doe/meet_john_doe.mp4",
    "bytes": 769066604,
-   "seconds": 7371
+   "seconds": 7371,
+   "imdb": 7.6,
+   "year": 1941,
+   "poster": "https://archive.org/services/img/meet_john_doe",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "mclintock",
@@ -3048,9 +634,13 @@
    "archiveItem": "https://archive.org/details/mclintok_widescreen",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "McLintock.mp4",
-   "url": "https://archive.org/download/mclintok_widescreen/McLintock.mp4",
+   "url": "http://archive.org/download/mclintok_widescreen/McLintock.mp4",
    "bytes": 1553674262,
-   "seconds": 7607
+   "seconds": 7607,
+   "imdb": 7.1,
+   "year": 1963,
+   "poster": "https://archive.org/services/img/mclintok_widescreen",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "angel-and-the-badman",
@@ -3061,22 +651,13 @@
    "archiveItem": "https://archive.org/details/angel_and_the_badman",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "angel_and_the_badman.mp4",
-   "url": "https://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4",
+   "url": "http://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4",
    "bytes": 622377473,
-   "seconds": 5971
-  },
-  {
-   "slug": "little-shop",
-   "title": "The Little Shop of Horrors (1960)",
-   "kind": "movie",
-   "genre": "Comedy horror",
-   "source": "Internet Archive",
-   "archiveItem": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "file": "TheLittleShopOfHorrors1960.mp4",
-   "url": "https://archive.org/download/TheLittleShopOfHorrors1960_765/TheLittleShopOfHorrors1960.mp4",
-   "bytes": 421113798,
-   "seconds": 4288
+   "seconds": 5971,
+   "imdb": 6.8,
+   "year": 1947,
+   "poster": "https://archive.org/services/img/angel_and_the_badman",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "flying-deuces",
@@ -3087,9 +668,13 @@
    "archiveItem": "https://archive.org/details/TheFlyingDeuces",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "The_Flying_Deuces.mp4",
-   "url": "https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4",
+   "url": "http://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4",
    "bytes": 425079141,
-   "seconds": 4078
+   "seconds": 4078,
+   "imdb": 6.7,
+   "year": 1939,
+   "poster": "https://archive.org/services/img/TheFlyingDeuces",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
    "slug": "memphis-belle",
@@ -3100,27 +685,205 @@
    "archiveItem": "https://archive.org/details/TheMemphisBelleAStoryofaFlyingFortress",
    "license": "http://creativecommons.org/licenses/publicdomain/",
    "file": "Memphis.BelleTheA.Story.Of.A.Flying.Fortress.1944.mp4",
-   "url": "https://archive.org/download/TheMemphisBelleAStoryofaFlyingFortress/Memphis.BelleTheA.Story.Of.A.Flying.Fortress.1944.mp4",
+   "url": "http://archive.org/download/TheMemphisBelleAStoryofaFlyingFortress/Memphis.BelleTheA.Story.Of.A.Flying.Fortress.1944.mp4",
    "bytes": 259639019,
-   "seconds": 2490
-  }
- ],
- "owned": [
-  {
-   "title": "Paranormal Activity 4 (2012, Unrated, 1080p)",
-   "kind": "movie",
-   "source": "Owned - Google Drive",
-   "drive": "https://drive.google.com/file/d/1c9Xuvtz_4fZwICXn80ZAZ54PTrtT2aUs/view",
-   "bytes": 1610834922,
-   "folder": "MacBook Pro Backup 2026-12-15 / Music/Music/iTunes/iTunes Media/Home Videos"
+   "seconds": 2490,
+   "imdb": 7.4,
+   "year": 1944,
+   "poster": "https://archive.org/services/img/TheMemphisBelleAStoryofaFlyingFortress",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   },
   {
-   "title": "The Daily Show, Feb 19 2013 (Alison Brie)",
-   "kind": "episode",
-   "source": "Owned - Google Drive",
-   "drive": "https://drive.google.com/file/d/1_hlvJEMs-g3yRLj2E9Jsxe-_pkuE1-GW/view",
-   "bytes": 488356051,
-   "folder": "MacBook Pro Backup 2026-12-15 / Music/Music/iTunes/iTunes Media/Home Videos"
+   "slug": "nosferatu",
+   "title": "Nosferatu (1922)",
+   "kind": "movie",
+   "genre": "Silent horror",
+   "year": 1922,
+   "imdb": 7.8,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/Nosferatu1922",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "file": "Nosferatu.mp4",
+   "url": "http://archive.org/download/Nosferatu1922/Nosferatu.mp4",
+   "seconds": 5514,
+   "poster": "https://archive.org/services/img/Nosferatu1922",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "metropolis",
+   "title": "Metropolis (1927)",
+   "kind": "movie",
+   "genre": "Silent sci-fi",
+   "year": 1927,
+   "imdb": 8.2,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/metropolis-1927-english-titles",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "file": "Metropolis-1927-EnglishTitles.mp4",
+   "url": "http://archive.org/download/metropolis-1927-english-titles/Metropolis-1927-EnglishTitles.mp4",
+   "seconds": 8937,
+   "poster": "https://archive.org/services/img/metropolis-1927-english-titles",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "the-general",
+   "title": "The General (1926, Buster Keaton)",
+   "kind": "movie",
+   "genre": "Silent comedy",
+   "year": 1926,
+   "imdb": 8.1,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/TheGeneralBusterKeaton1926",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "file": "TheGeneral2.mp4",
+   "url": "http://archive.org/download/TheGeneralBusterKeaton1926/TheGeneral2.mp4",
+   "seconds": 4725,
+   "poster": "https://archive.org/services/img/TheGeneralBusterKeaton1926",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "detour",
+   "title": "Detour (1945)",
+   "kind": "movie",
+   "genre": "Film noir",
+   "year": 1945,
+   "imdb": 7.3,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/Detour",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "Detour.mp4",
+   "url": "http://archive.org/download/Detour/Detour.mp4",
+   "seconds": 4058,
+   "poster": "https://archive.org/services/img/Detour",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "doa",
+   "title": "D.O.A. (1950)",
+   "kind": "movie",
+   "genre": "Film noir",
+   "year": 1950,
+   "imdb": 7.2,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/doa_ipod",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "doa.mp4",
+   "url": "http://archive.org/download/doa_ipod/doa.mp4",
+   "seconds": 4990,
+   "poster": "https://archive.org/services/img/doa_ipod",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "phantom-of-the-opera",
+   "title": "The Phantom of the Opera (1925)",
+   "kind": "movie",
+   "genre": "Silent horror",
+   "year": 1925,
+   "imdb": 7.5,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/ThePhantomoftheOpera",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "Phantom_of_the_Opera_512kb.mp4",
+   "url": "http://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+   "seconds": 6389,
+   "poster": "https://archive.org/services/img/ThePhantomoftheOpera",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "caligari",
+   "title": "The Cabinet of Dr. Caligari (1920)",
+   "kind": "movie",
+   "genre": "Silent horror",
+   "year": 1920,
+   "imdb": 8.0,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "The_Cabinet_of_Dr._Caligari_512kb.mp4",
+   "url": "http://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4",
+   "seconds": 3061,
+   "poster": "https://archive.org/services/img/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "kansas-city-confidential",
+   "title": "Kansas City Confidential (1952)",
+   "kind": "movie",
+   "genre": "Film noir",
+   "year": 1952,
+   "imdb": 7.3,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/kansascityconfidencial",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "kansascityconfidencial.mp4",
+   "url": "http://archive.org/download/kansascityconfidencial/kansascityconfidencial.mp4",
+   "seconds": 5941,
+   "poster": "https://archive.org/services/img/kansascityconfidencial",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "cyrano",
+   "title": "Cyrano de Bergerac (1950)",
+   "kind": "movie",
+   "genre": "Adventure drama",
+   "year": 1950,
+   "imdb": 7.4,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/Cyrano_DeBergerac",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "Cyrano_De_Bergerac.mp4",
+   "url": "http://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4",
+   "seconds": 6773,
+   "poster": "https://archive.org/services/img/Cyrano_DeBergerac",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "suddenly",
+   "title": "Suddenly (1954, Frank Sinatra)",
+   "kind": "movie",
+   "genre": "Thriller",
+   "year": 1954,
+   "imdb": 6.8,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/suddenly",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "suddenly.mp4",
+   "url": "http://archive.org/download/suddenly/suddenly.mp4",
+   "seconds": 4533,
+   "poster": "https://archive.org/services/img/suddenly",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "hitch-hiker",
+   "title": "The Hitch-Hiker (1953)",
+   "kind": "movie",
+   "genre": "Film noir",
+   "year": 1953,
+   "imdb": 6.9,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/Hitch_Hiker",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "file": "Hitch-Hiker.mp4",
+   "url": "http://archive.org/download/Hitch_Hiker/Hitch-Hiker.mp4",
+   "seconds": 4248,
+   "poster": "https://archive.org/services/img/Hitch_Hiker",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
+  },
+  {
+   "slug": "last-man-on-earth",
+   "title": "The Last Man on Earth (1964, Vincent Price)",
+   "kind": "movie",
+   "genre": "Sci-fi horror",
+   "year": 1964,
+   "imdb": 6.7,
+   "source": "Internet Archive",
+   "archiveItem": "https://archive.org/details/TheLastManOnEarth_72",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "file": "the_last_man_on_earth.mp4",
+   "url": "http://archive.org/download/TheLastManOnEarth_72/the_last_man_on_earth.mp4",
+   "seconds": 5190,
+   "poster": "https://archive.org/services/img/TheLastManOnEarth_72",
+   "relayNote": "Use this http:// link in the player; the https://archive.org form returns 422 on the relay."
   }
  ]
 }
